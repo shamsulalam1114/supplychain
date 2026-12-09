@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+CardioVascular*
+LSTM.ipynb
+Hospitality_Supplier_Selection_ML_XAI_FL_error.ipynb
+Supplier_selection_ML_part.docx
+outputs/

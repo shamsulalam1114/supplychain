@@ -1,0 +1,443 @@
+eval_id,hotel_id,hotel_name,region,star,supplier_id,supplier_tier,Category,contract_type,compliance_status,months_as_supplier,lead_time_days,min_order_qty,previous_complaints,C1,C2,C3,C4,C5,C6,C7,C8,C9,C10,C11,C12,Business trend
+EVAL-0001,H01,Pan Pacific Sonargaon,Dhaka,5,BKD-004,Local market vendor,bakery & dairy,Monthly rolling,BSTI certified,6,1.0,200,4,5,3,3,6,7,4,3,3,4.0,5.0,4,3.0,Discontinued
+EVAL-0002,H01,Pan Pacific Sonargaon,Dhaka,5,PKG-005,Regional distributor,packaging & disposables,Spot purchase,BSTI certified,36,2.4,1000,1,7,6,5,3,4,7,7,7,2.0,4.0,3,,Remained same
+EVAL-0003,H01,Pan Pacific Sonargaon,Dhaka,5,VGT-011,Regional distributor,fresh vegetables & fruits,Annual contract,Halal certified,12,1.0,50,0,5,5,6,5,7,3,3,4,3.0,5.0,3,3.0,Remained same
+EVAL-0004,H01,Pan Pacific Sonargaon,Dhaka,5,PKG-008,Local market vendor,packaging & disposables,Monthly rolling,Fire safety NOC only,6,1.0,100,4,5,6,5,2,2,1,4,3,4.0,4.0,1,3.0,Discontinued
+EVAL-0005,H01,Pan Pacific Sonargaon,Dhaka,5,FSH-003,Local market vendor,fresh fish & seafood,Monthly rolling,Uncertified,24,3.0,5,2,5,5,6,1,1,1,1,1,1.0,,1,1.0,Decreased
+EVAL-0006,H01,Pan Pacific Sonargaon,Dhaka,5,VGT-003,National brand,fresh vegetables & fruits,Monthly rolling,Fire safety NOC only,6,2.0,100,0,6,4,6,3,2,3,3,6,5.0,4.0,6,,Remained same
+EVAL-0007,H01,Pan Pacific Sonargaon,Dhaka,5,HKC-008,Local market vendor,housekeeping chemicals,Monthly rolling,Uncertified,18,2.0,10,0,6,4,4,5,2,7,6,6,5.0,3.0,6,5.0,Remained same
+EVAL-0008,H01,Pan Pacific Sonargaon,Dhaka,5,FSH-027,Regional distributor,fresh fish & seafood,Seasonal contract,Halal certified,6,3.0,5,0,3,5,6,3,3,4,6,4,3.0,4.0,5,1.0,Remained same
+EVAL-0009,H01,Pan Pacific Sonargaon,Dhaka,5,BKD-002,Local market vendor,bakery & dairy,Spot purchase,Uncertified,48,1.0,200,1,2,3,2,7,6,1,1,3,2.0,3.0,1,3.0,Discontinued
+EVAL-0010,H01,Pan Pacific Sonargaon,Dhaka,5,FSH-005,Regional distributor,fresh fish & seafood,Seasonal contract,BSTI certified,36,2.0,5,2,4,4,4,7,5,4,7,5,,2.0,3,6.0,Decreased
+EVAL-0011,H01,Pan Pacific Sonargaon,Dhaka,5,PTR-019,Regional distributor,poultry & meat,Annual contract,BSTI certified,36,1.0,10,1,4,7,4,2,4,2,1,1,1.0,5.0,2,2.0,Decreased
+EVAL-0012,H01,Pan Pacific Sonargaon,Dhaka,5,PKG-004,Regional distributor,packaging & disposables,Monthly rolling,BSTI certified,36,6.6,500,1,6,7,5,2,3,2,4,3,2.0,3.0,3,1.0,Remained same
+EVAL-0013,H01,Pan Pacific Sonargaon,Dhaka,5,VGT-006,Local market vendor,fresh vegetables & fruits,Monthly rolling,Halal certified,6,1.0,100,1,4,5,5,3,4,5,5,3,5.0,3.0,1,5.0,Remained same
+EVAL-0014,H01,Pan Pacific Sonargaon,Dhaka,5,BKD-001,Regional distributor,bakery & dairy,Annual contract,Halal certified,12,3.2,100,0,7,5,6,4,4,2,3,2,1.0,4.0,1,7.0,Remained same
+EVAL-0015,H01,Pan Pacific Sonargaon,Dhaka,5,PTR-007,National brand,poultry & meat,Monthly rolling,Halal certified,12,1.0,100,2,7,7,7,6,7,5,5,4,2.0,,3,1.0,Increased
+EVAL-0016,H01,Pan Pacific Sonargaon,Dhaka,5,GAT-002,National brand,guest amenities & toiletries,Annual contract,Uncertified,60,5.4,500,1,4,7,5,7,7,7,7,6,6.0,7.0,4,4.0,Increased
+EVAL-0017,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,PTR-008,Regional distributor,poultry & meat,Annual contract,Halal certified,60,1.0,50,0,7,5,5,6,2,3,6,5,1.0,4.0,3,2.0,Remained same
+EVAL-0018,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,DRS-012,Regional distributor,dry ration & spices,Spot purchase,BSTI certified,36,6.3,500,3,5,1,4,4,6,5,4,1,3.0,3.0,2,5.0,Discontinued
+EVAL-0019,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,HKC-002,Regional distributor,housekeeping chemicals,Spot purchase,BSTI certified,6,7.9,10,0,6,7,6,4,4,4,5,3,7.0,6.0,5,5.0,Increased
+EVAL-0020,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,VGT-008,Local market vendor,fresh vegetables & fruits,Monthly rolling,Uncertified,24,1.0,50,0,3,3,6,1,4,6,4,4,5.0,,1,2.0,Decreased
+EVAL-0021,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,BKD-013,Regional distributor,bakery & dairy,Annual contract,Halal certified,24,4.4,200,3,2,5,3,7,6,5,4,5,3.0,1.0,3,3.0,Decreased
+EVAL-0022,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,FSH-028,Local market vendor,fresh fish & seafood,Seasonal contract,Uncertified,36,1.0,10,0,4,4,4,3,3,3,2,5,3.0,4.0,2,3.0,Decreased
+EVAL-0023,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,FSH-023,Local market vendor,fresh fish & seafood,Annual contract,Uncertified,3,1.0,5,0,4,5,5,7,7,6,7,7,4.0,4.0,5,6.0,Remained same
+EVAL-0024,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,FSH-004,National brand,fresh fish & seafood,,Halal certified,24,2.0,5,0,7,6,7,7,6,4,7,7,2.0,3.0,2,,Increased
+EVAL-0025,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,VGT-003,National brand,fresh vegetables & fruits,Seasonal contract,Halal certified,3,2.0,50,0,6,3,5,2,1,6,7,7,2.0,3.0,6,3.0,Remained same
+EVAL-0026,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,FSH-019,Regional distributor,fresh fish & seafood,Annual contract,Fire safety NOC only,12,2.0,10,0,4,5,3,5,7,3,4,3,1.0,3.0,1,2.0,Decreased
+EVAL-0027,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,DRS-001,Local market vendor,dry ration & spices,Seasonal contract,BSTI certified,24,2.0,100,1,4,4,4,2,3,4,6,6,6.0,6.0,7,4.0,Decreased
+EVAL-0028,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,FSH-030,Regional distributor,fresh fish & seafood,Monthly rolling,Halal certified,84,3.0,10,1,5,4,5,5,3,4,5,3,3.0,2.0,2,1.0,Decreased
+EVAL-0029,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,BKD-015,Local market vendor,bakery & dairy,Annual contract,BGMEA/BKMEA approved,18,2.0,200,1,4,5,4,5,3,3,2,3,7.0,3.0,3,5.0,Decreased
+EVAL-0030,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,FSH-008,Local market vendor,fresh fish & seafood,Annual contract,Fire safety NOC only,24,1.0,50,0,5,7,5,3,5,3,4,3,4.0,,7,,Remained same
+EVAL-0031,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,PTR-002,Regional distributor,poultry & meat,Annual contract,BGMEA/BKMEA approved,24,1.0,10,1,4,4,4,3,6,6,7,5,2.0,2.0,3,5.0,Decreased
+EVAL-0032,H02,Radisson Blu Dhaka Water Garden,Dhaka,5,BKD-003,Local market vendor,bakery & dairy,Seasonal contract,Halal certified,6,3.0,50,1,2,3,4,4,4,5,4,4,1.0,3.0,1,6.0,Decreased
+EVAL-0033,H03,InterContinental Dhaka,Dhaka,5,BKD-006,National brand,bakery & dairy,Monthly rolling,Halal certified,24,9.3,50,1,5,1,5,5,4,6,6,7,1.0,3.0,4,6.0,Discontinued
+EVAL-0034,H03,InterContinental Dhaka,Dhaka,5,LIN-003,Local market vendor,linen & textiles,Monthly rolling,Uncertified,36,1.0,50,2,5,5,5,3,3,4,3,3,3.0,5.0,2,,Decreased
+EVAL-0035,H03,InterContinental Dhaka,Dhaka,5,LIN-011,Local market vendor,linen & textiles,Annual contract,BSTI certified,24,3.0,50,0,6,6,5,4,3,4,5,4,4.0,6.0,2,,Remained same
+EVAL-0036,H03,InterContinental Dhaka,Dhaka,5,PTR-006,Regional distributor,poultry & meat,Annual contract,Halal certified,6,1.0,10,1,4,5,6,5,7,6,3,3,3.0,,3,6.0,Decreased
+EVAL-0037,H03,InterContinental Dhaka,Dhaka,5,GAT-009,Local market vendor,guest amenities & toiletries,Annual contract,Halal certified,24,2.0,200,0,2,2,3,4,3,4,5,5,5.0,6.0,5,5.0,Discontinued
+EVAL-0038,H03,InterContinental Dhaka,Dhaka,5,LIN-012,Regional distributor,linen & textiles,Monthly rolling,Uncertified,36,3.4,50,0,6,5,5,6,5,4,3,2,5.0,3.0,7,7.0,Remained same
+EVAL-0039,H03,InterContinental Dhaka,Dhaka,5,VGT-014,Regional distributor,fresh vegetables & fruits,Monthly rolling,BGMEA/BKMEA approved,6,2.0,100,1,7,7,5,4,4,5,4,5,3.0,3.0,6,,Remained same
+EVAL-0040,H03,InterContinental Dhaka,Dhaka,5,PTR-005,Regional distributor,poultry & meat,Annual contract,Halal certified,3,1.0,10,4,4,3,5,5,3,5,6,5,4.0,7.0,6,5.0,Discontinued
+EVAL-0041,H03,InterContinental Dhaka,Dhaka,5,HKC-006,Local market vendor,housekeeping chemicals,Annual contract,Uncertified,6,3.0,10,2,5,5,5,5,4,1,1,1,6.0,3.0,3,4.0,Decreased
+EVAL-0042,H03,InterContinental Dhaka,Dhaka,5,FSH-017,Regional distributor,fresh fish & seafood,Monthly rolling,BSTI certified,3,1.0,5,1,6,4,5,3,1,5,6,5,7.0,6.0,7,5.0,Remained same
+EVAL-0043,H03,InterContinental Dhaka,Dhaka,5,HKC-001,Regional distributor,housekeeping chemicals,Spot purchase,Halal certified,60,4.4,50,2,2,3,2,4,4,4,7,5,1.0,2.0,2,3.0,Discontinued
+EVAL-0044,H03,InterContinental Dhaka,Dhaka,5,DRS-004,Regional distributor,dry ration & spices,Monthly rolling,Uncertified,36,5.1,500,1,5,4,3,6,2,2,3,2,2.0,,1,1.0,Discontinued
+EVAL-0045,H03,InterContinental Dhaka,Dhaka,5,DRS-007,Regional distributor,dry ration & spices,Monthly rolling,BGMEA/BKMEA approved,24,4.8,100,0,7,6,6,6,5,3,4,3,,5.0,4,5.0,Remained same
+EVAL-0046,H03,InterContinental Dhaka,Dhaka,5,BKD-016,Local market vendor,bakery & dairy,Seasonal contract,Uncertified,12,1.0,50,0,2,3,3,1,1,5,7,4,4.0,4.0,4,6.0,Decreased
+EVAL-0047,H03,InterContinental Dhaka,Dhaka,5,GAT-006,Regional distributor,guest amenities & toiletries,Annual contract,Fire safety NOC only,6,4.2,100,2,5,5,5,4,4,5,5,4,1.0,,3,3.0,Decreased
+EVAL-0048,H03,InterContinental Dhaka,Dhaka,5,FSH-020,Regional distributor,fresh fish & seafood,Monthly rolling,Fire safety NOC only,60,3.0,50,0,4,3,3,4,3,3,6,7,3.0,4.0,3,5.0,Decreased
+EVAL-0049,H04,Hotel Sarina Dhaka,Dhaka,4,GAT-006,Regional distributor,guest amenities & toiletries,Monthly rolling,BGMEA/BKMEA approved,12,4.9,200,0,3,4,5,3,7,3,5,5,3.0,2.0,4,2.0,Remained same
+EVAL-0050,H04,Hotel Sarina Dhaka,Dhaka,4,FSH-021,Local market vendor,fresh fish & seafood,Monthly rolling,Uncertified,24,2.0,10,0,6,5,6,1,1,2,2,1,7.0,5.0,4,5.0,Remained same
+EVAL-0051,H04,Hotel Sarina Dhaka,Dhaka,4,DRS-011,Local market vendor,dry ration & spices,Annual contract,Uncertified,60,2.0,500,0,5,4,3,4,3,6,1,3,7.0,4.0,4,4.0,Decreased
+EVAL-0052,H04,Hotel Sarina Dhaka,Dhaka,4,GAT-002,National brand,guest amenities & toiletries,Seasonal contract,Halal certified,24,9.7,50,3,5,7,5,7,6,6,5,7,3.0,1.0,4,4.0,Increased
+EVAL-0053,H04,Hotel Sarina Dhaka,Dhaka,4,FSH-029,Local market vendor,fresh fish & seafood,Monthly rolling,Halal certified,24,1.0,50,0,4,5,5,4,5,3,6,3,3.0,3.0,2,4.0,Remained same
+EVAL-0054,H04,Hotel Sarina Dhaka,Dhaka,4,BKD-011,Regional distributor,bakery & dairy,Annual contract,Halal certified,36,4.7,50,1,4,3,2,4,5,6,4,6,4.0,,3,4.0,Discontinued
+EVAL-0055,H04,Hotel Sarina Dhaka,Dhaka,4,DRS-001,Local market vendor,dry ration & spices,Annual contract,BSTI certified,18,2.0,50,1,6,7,3,1,2,7,5,5,3.0,4.0,3,1.0,Remained same
+EVAL-0056,H04,Hotel Sarina Dhaka,Dhaka,4,FSH-022,Regional distributor,fresh fish & seafood,Monthly rolling,Fire safety NOC only,36,2.0,10,0,2,5,5,1,4,4,5,4,6.0,5.0,5,3.0,Remained same
+EVAL-0057,H04,Hotel Sarina Dhaka,Dhaka,4,GAT-007,Local market vendor,guest amenities & toiletries,Seasonal contract,Uncertified,36,2.0,50,3,3,3,2,4,7,3,6,3,2.0,3.0,6,4.0,Discontinued
+EVAL-0058,H04,Hotel Sarina Dhaka,Dhaka,4,PTR-016,National brand,poultry & meat,Spot purchase,BGMEA/BKMEA approved,6,2.0,20,2,5,7,5,7,7,6,6,4,2.0,1.0,2,5.0,Remained same
+EVAL-0059,H04,Hotel Sarina Dhaka,Dhaka,4,HKC-006,Local market vendor,housekeeping chemicals,Monthly rolling,Halal certified,36,2.0,20,2,5,5,5,2,3,2,3,4,,4.0,5,7.0,Decreased
+EVAL-0060,H04,Hotel Sarina Dhaka,Dhaka,4,GAT-001,Regional distributor,guest amenities & toiletries,Annual contract,Fire safety NOC only,36,7.6,50,0,5,7,6,5,4,7,5,7,4.0,7.0,3,4.0,Increased
+EVAL-0061,H04,Hotel Sarina Dhaka,Dhaka,4,PKG-007,Local market vendor,packaging & disposables,Annual contract,Fire safety NOC only,3,2.0,1000,0,3,4,2,3,4,2,1,4,7.0,5.0,4,7.0,Discontinued
+EVAL-0062,H04,Hotel Sarina Dhaka,Dhaka,4,GAT-009,Local market vendor,guest amenities & toiletries,Seasonal contract,Halal certified,60,4.0,50,0,1,3,3,4,2,2,1,1,1.0,3.0,2,2.0,Discontinued
+EVAL-0063,H05,Four Points by Sheraton Dhaka,Dhaka,4,BKD-016,Local market vendor,bakery & dairy,Spot purchase,Halal certified,6,2.0,200,1,6,6,6,6,4,3,1,2,2.0,3.0,1,2.0,Remained same
+EVAL-0064,H05,Four Points by Sheraton Dhaka,Dhaka,4,GAT-004,Local market vendor,guest amenities & toiletries,Spot purchase,Uncertified,18,3.0,500,1,5,4,4,2,3,1,1,3,5.0,7.0,7,6.0,Decreased
+EVAL-0065,H05,Four Points by Sheraton Dhaka,Dhaka,4,LIN-010,Local market vendor,linen & textiles,Monthly rolling,Uncertified,18,3.0,100,1,4,3,6,5,5,6,7,6,4.0,4.0,3,4.0,Decreased
+EVAL-0066,H05,Four Points by Sheraton Dhaka,Dhaka,4,PKG-004,Regional distributor,packaging & disposables,,Uncertified,24,4.6,100,0,3,3,5,6,4,3,2,3,4.0,2.0,7,4.0,Decreased
+EVAL-0067,H05,Four Points by Sheraton Dhaka,Dhaka,4,FSH-007,Regional distributor,fresh fish & seafood,Monthly rolling,BSTI certified,12,2.0,20,1,7,6,6,6,3,2,3,3,7.0,3.0,1,3.0,Remained same
+EVAL-0068,H05,Four Points by Sheraton Dhaka,Dhaka,4,DRS-001,Local market vendor,dry ration & spices,Annual contract,BGMEA/BKMEA approved,36,2.0,200,0,3,4,3,7,6,4,6,4,6.0,,5,5.0,Remained same
+EVAL-0069,H05,Four Points by Sheraton Dhaka,Dhaka,4,VGT-015,National brand,fresh vegetables & fruits,Annual contract,BSTI certified,12,1.0,20,0,4,6,5,4,4,5,6,3,3.0,1.0,2,2.0,Remained same
+EVAL-0070,H05,Four Points by Sheraton Dhaka,Dhaka,4,PTR-005,Regional distributor,poultry & meat,,BGMEA/BKMEA approved,60,1.0,20,2,6,4,5,4,6,2,4,4,3.0,3.0,6,4.0,Remained same
+EVAL-0071,H05,Four Points by Sheraton Dhaka,Dhaka,4,FSH-012,Local market vendor,fresh fish & seafood,Monthly rolling,Uncertified,6,1.0,20,2,4,3,5,5,6,4,4,6,5.0,2.0,2,4.0,Decreased
+EVAL-0072,H05,Four Points by Sheraton Dhaka,Dhaka,4,FSH-013,Local market vendor,fresh fish & seafood,Annual contract,,84,1.0,50,4,4,3,4,1,1,5,3,5,2.0,3.0,5,3.0,Discontinued
+EVAL-0073,H05,Four Points by Sheraton Dhaka,Dhaka,4,FSH-027,Regional distributor,fresh fish & seafood,Spot purchase,Fire safety NOC only,24,2.0,5,0,5,3,3,2,3,1,6,4,4.0,,3,2.0,Decreased
+EVAL-0074,H05,Four Points by Sheraton Dhaka,Dhaka,4,GAT-009,Local market vendor,guest amenities & toiletries,Annual contract,Uncertified,12,2.0,200,1,1,3,2,6,4,4,2,2,5.0,4.0,2,5.0,Discontinued
+EVAL-0075,H05,Four Points by Sheraton Dhaka,Dhaka,4,FSH-031,Regional distributor,fresh fish & seafood,Annual contract,Halal certified,18,2.0,20,0,4,3,6,5,5,4,3,6,5.0,3.0,2,2.0,Remained same
+EVAL-0076,H05,Four Points by Sheraton Dhaka,Dhaka,4,FSH-019,Regional distributor,fresh fish & seafood,Monthly rolling,BSTI certified,24,1.0,5,2,6,5,5,5,2,4,4,2,4.0,3.0,4,3.0,Remained same
+EVAL-0077,H06,Lakeshore Hotel Dhaka,Dhaka,4,DRS-007,Regional distributor,dry ration & spices,Monthly rolling,Fire safety NOC only,48,5.3,500,1,1,3,4,6,7,5,6,4,6.0,4.0,6,5.0,Decreased
+EVAL-0078,H06,Lakeshore Hotel Dhaka,Dhaka,4,VGT-018,National brand,fresh vegetables & fruits,Monthly rolling,BGMEA/BKMEA approved,3,2.0,50,0,4,7,6,6,7,6,7,5,5.0,4.0,4,5.0,Increased
+EVAL-0079,H06,Lakeshore Hotel Dhaka,Dhaka,4,PTR-001,Regional distributor,poultry & meat,Monthly rolling,Halal certified,6,1.0,50,0,1,2,3,7,5,5,4,6,5.0,7.0,3,3.0,Discontinued
+EVAL-0080,H06,Lakeshore Hotel Dhaka,Dhaka,4,PTR-006,Regional distributor,poultry & meat,Annual contract,Halal certified,12,,100,3,4,5,5,1,1,5,3,5,3.0,1.0,4,3.0,Decreased
+EVAL-0081,H06,Lakeshore Hotel Dhaka,Dhaka,4,DRS-001,Local market vendor,dry ration & spices,Annual contract,Uncertified,48,2.0,500,1,5,6,4,4,7,4,3,3,7.0,6.0,6,,Remained same
+EVAL-0082,H06,Lakeshore Hotel Dhaka,Dhaka,4,DRS-005,National brand,dry ration & spices,Monthly rolling,Uncertified,36,9.7,50,2,7,5,5,4,2,5,5,6,7.0,,2,3.0,Decreased
+EVAL-0083,H06,Lakeshore Hotel Dhaka,Dhaka,4,DRS-009,Regional distributor,dry ration & spices,Monthly rolling,Uncertified,12,3.2,50,1,5,4,3,4,5,5,7,3,,7.0,7,5.0,Decreased
+EVAL-0084,H06,Lakeshore Hotel Dhaka,Dhaka,4,BKD-008,Regional distributor,bakery & dairy,Annual contract,Fire safety NOC only,18,,200,5,4,5,4,2,2,6,7,4,3.0,4.0,5,4.0,Discontinued
+EVAL-0085,H06,Lakeshore Hotel Dhaka,Dhaka,4,FSH-020,Regional distributor,fresh fish & seafood,Seasonal contract,BSTI certified,24,1.0,10,2,3,5,5,3,4,4,3,3,4.0,3.0,4,4.0,Decreased
+EVAL-0086,H06,Lakeshore Hotel Dhaka,Dhaka,4,FSH-018,Regional distributor,fresh fish & seafood,Annual contract,BSTI certified,6,2.0,5,1,5,6,6,5,6,3,4,3,3.0,5.0,5,5.0,Remained same
+EVAL-0087,H06,Lakeshore Hotel Dhaka,Dhaka,4,FSH-033,Regional distributor,fresh fish & seafood,Monthly rolling,BSTI certified,18,3.0,5,1,2,5,4,1,2,5,2,1,3.0,5.0,1,2.0,Decreased
+EVAL-0088,H06,Lakeshore Hotel Dhaka,Dhaka,4,BKD-009,National brand,bakery & dairy,Seasonal contract,BSTI certified,48,11.2,100,0,7,7,6,6,6,6,7,7,,3.0,6,,Increased
+EVAL-0089,H06,Lakeshore Hotel Dhaka,Dhaka,4,VGT-012,National brand,fresh vegetables & fruits,Monthly rolling,Fire safety NOC only,24,1.0,20,3,4,6,5,3,6,7,5,7,4.0,3.0,2,2.0,Remained same
+EVAL-0090,H06,Lakeshore Hotel Dhaka,Dhaka,4,GAT-003,National brand,guest amenities & toiletries,Annual contract,BSTI certified,6,6.3,100,0,6,6,7,4,5,7,5,5,6.0,3.0,6,5.0,Increased
+EVAL-0091,H07,Best Western Plus Maple Leaf,Dhaka,4,VGT-011,Regional distributor,fresh vegetables & fruits,Annual contract,BSTI certified,12,1.0,100,1,5,6,4,4,2,4,7,4,2.0,2.0,2,1.0,Remained same
+EVAL-0092,H07,Best Western Plus Maple Leaf,Dhaka,4,HKC-010,Regional distributor,housekeeping chemicals,Seasonal contract,,18,5.4,20,4,7,6,6,6,4,1,5,2,5.0,4.0,3,5.0,Discontinued
+EVAL-0093,H07,Best Western Plus Maple Leaf,Dhaka,4,BKD-012,Local market vendor,bakery & dairy,Monthly rolling,Halal certified,12,4.0,50,0,3,5,6,5,4,3,2,4,5.0,7.0,3,5.0,Remained same
+EVAL-0094,H07,Best Western Plus Maple Leaf,Dhaka,4,PTR-003,National brand,poultry & meat,Spot purchase,BGMEA/BKMEA approved,36,3.0,50,3,5,6,4,4,3,6,3,7,,2.0,5,3.0,Remained same
+EVAL-0095,H07,Best Western Plus Maple Leaf,Dhaka,4,PTR-002,Regional distributor,poultry & meat,Annual contract,BSTI certified,6,1.0,10,0,7,5,7,5,4,1,2,3,6.0,3.0,5,6.0,Remained same
+EVAL-0096,H07,Best Western Plus Maple Leaf,Dhaka,4,FSH-032,National brand,fresh fish & seafood,Seasonal contract,Halal certified,12,,10,1,7,7,7,2,2,6,4,3,6.0,5.0,7,4.0,Increased
+EVAL-0097,H07,Best Western Plus Maple Leaf,Dhaka,4,BKD-005,Regional distributor,bakery & dairy,Spot purchase,Fire safety NOC only,12,6.4,50,1,4,4,5,6,4,1,3,5,4.0,4.0,3,1.0,Decreased
+EVAL-0098,H07,Best Western Plus Maple Leaf,Dhaka,4,FSH-002,Local market vendor,fresh fish & seafood,Seasonal contract,Halal certified,24,2.0,5,2,4,4,2,4,3,1,2,2,3.0,3.0,2,3.0,Discontinued
+EVAL-0099,H07,Best Western Plus Maple Leaf,Dhaka,4,HKC-001,Regional distributor,housekeeping chemicals,Annual contract,Halal certified,12,2.6,100,2,4,6,4,2,3,3,3,1,5.0,1.0,4,4.0,Decreased
+EVAL-0100,H07,Best Western Plus Maple Leaf,Dhaka,4,PTR-020,Local market vendor,poultry & meat,Annual contract,BGMEA/BKMEA approved,84,2.0,100,1,2,3,3,4,1,5,6,5,4.0,7.0,5,5.0,Decreased
+EVAL-0101,H07,Best Western Plus Maple Leaf,Dhaka,4,BKD-004,Local market vendor,bakery & dairy,Annual contract,Uncertified,12,2.0,100,0,4,4,4,6,6,3,3,5,4.0,2.0,2,3.0,Remained same
+EVAL-0102,H07,Best Western Plus Maple Leaf,Dhaka,4,FSH-026,National brand,fresh fish & seafood,Annual contract,Uncertified,24,2.0,5,0,6,4,7,4,6,3,4,3,5.0,5.0,6,5.0,Remained same
+EVAL-0103,H07,Best Western Plus Maple Leaf,Dhaka,4,VGT-002,National brand,fresh vegetables & fruits,Monthly rolling,BSTI certified,60,2.0,20,0,5,6,4,6,7,6,7,6,,5.0,6,3.0,Remained same
+EVAL-0104,H07,Best Western Plus Maple Leaf,Dhaka,4,GAT-003,National brand,guest amenities & toiletries,Spot purchase,Uncertified,18,7.1,500,1,2,3,2,1,5,6,3,5,6.0,3.0,5,2.0,Discontinued
+EVAL-0105,H08,Hotel Amari Dhaka,Dhaka,4,VGT-004,National brand,fresh vegetables & fruits,Spot purchase,Fire safety NOC only,36,1.0,50,0,4,4,4,2,3,7,7,7,5.0,7.0,6,4.0,Remained same
+EVAL-0106,H08,Hotel Amari Dhaka,Dhaka,4,FSH-029,Local market vendor,fresh fish & seafood,Annual contract,BSTI certified,36,2.0,20,0,3,5,3,1,2,7,6,5,3.0,1.0,4,,Decreased
+EVAL-0107,H08,Hotel Amari Dhaka,Dhaka,4,PTR-006,Regional distributor,poultry & meat,Monthly rolling,BGMEA/BKMEA approved,84,1.0,50,2,3,7,5,4,2,4,7,4,3.0,5.0,4,5.0,Remained same
+EVAL-0108,H08,Hotel Amari Dhaka,Dhaka,4,FSH-004,National brand,fresh fish & seafood,Annual contract,BSTI certified,60,1.0,50,3,5,3,5,4,4,6,6,7,3.0,,6,5.0,Remained same
+EVAL-0109,H08,Hotel Amari Dhaka,Dhaka,4,BKD-016,Local market vendor,bakery & dairy,Annual contract,Uncertified,18,1.0,200,3,2,5,4,7,4,6,4,6,7.0,5.0,5,5.0,Decreased
+EVAL-0110,H08,Hotel Amari Dhaka,Dhaka,4,DRS-013,National brand,dry ration & spices,Monthly rolling,Fire safety NOC only,24,6.8,100,0,4,7,7,2,1,6,4,5,6.0,6.0,3,5.0,Increased
+EVAL-0111,H08,Hotel Amari Dhaka,Dhaka,4,DRS-014,Regional distributor,dry ration & spices,Monthly rolling,Halal certified,60,4.3,100,0,4,6,6,6,4,2,2,2,2.0,5.0,5,5.0,Remained same
+EVAL-0112,H08,Hotel Amari Dhaka,Dhaka,4,BKD-008,Regional distributor,bakery & dairy,Spot purchase,BSTI certified,18,8.1,50,0,3,4,4,5,3,6,7,6,2.0,1.0,1,1.0,Decreased
+EVAL-0113,H08,Hotel Amari Dhaka,Dhaka,4,FSH-028,Local market vendor,fresh fish & seafood,Monthly rolling,Uncertified,6,2.0,20,0,4,4,6,3,4,5,5,7,1.0,1.0,1,4.0,Decreased
+EVAL-0114,H08,Hotel Amari Dhaka,Dhaka,4,FSH-021,Local market vendor,fresh fish & seafood,Spot purchase,Uncertified,12,3.0,5,1,7,4,5,4,5,3,2,2,2.0,4.0,3,,Decreased
+EVAL-0115,H08,Hotel Amari Dhaka,Dhaka,4,BKD-004,Local market vendor,bakery & dairy,Annual contract,,60,2.0,50,0,3,4,3,5,6,2,2,2,3.0,4.0,4,4.0,Discontinued
+EVAL-0116,H08,Hotel Amari Dhaka,Dhaka,4,PTR-024,Regional distributor,poultry & meat,Annual contract,Halal certified,12,1.0,20,4,5,5,7,5,3,4,5,5,1.0,1.0,3,1.0,Discontinued
+EVAL-0117,H08,Hotel Amari Dhaka,Dhaka,4,FSH-008,Local market vendor,fresh fish & seafood,Monthly rolling,,3,3.0,10,1,3,3,3,2,2,5,6,5,1.0,,3,1.0,Discontinued
+EVAL-0118,H08,Hotel Amari Dhaka,Dhaka,4,HKC-009,Local market vendor,housekeeping chemicals,Seasonal contract,Uncertified,18,1.0,100,2,5,4,3,5,5,4,3,5,4.0,6.0,4,4.0,Decreased
+EVAL-0119,H09,Le Meridien Dhaka,Dhaka,4,PTR-012,National brand,poultry & meat,Annual contract,Halal certified,12,1.0,10,2,5,5,5,7,7,3,3,3,1.0,4.0,3,5.0,Remained same
+EVAL-0120,H09,Le Meridien Dhaka,Dhaka,4,PTR-020,Local market vendor,poultry & meat,Monthly rolling,Uncertified,18,3.0,50,0,3,5,2,3,3,5,6,5,4.0,3.0,4,2.0,Discontinued
+EVAL-0121,H09,Le Meridien Dhaka,Dhaka,4,PKG-008,Local market vendor,packaging & disposables,Annual contract,Fire safety NOC only,12,1.0,200,1,1,2,2,3,3,3,2,4,2.0,2.0,1,2.0,Discontinued
+EVAL-0122,H09,Le Meridien Dhaka,Dhaka,4,PTR-009,Regional distributor,poultry & meat,Monthly rolling,BSTI certified,18,2.0,20,0,3,4,5,6,4,6,7,7,3.0,3.0,4,3.0,Remained same
+EVAL-0123,H09,Le Meridien Dhaka,Dhaka,4,DRS-010,Local market vendor,dry ration & spices,Monthly rolling,Uncertified,12,1.0,200,0,4,7,5,4,4,5,6,5,4.0,5.0,3,1.0,Remained same
+EVAL-0124,H09,Le Meridien Dhaka,Dhaka,4,VGT-009,Regional distributor,fresh vegetables & fruits,Annual contract,Uncertified,18,2.0,50,3,5,7,6,3,3,6,7,7,3.0,1.0,1,6.0,Remained same
+EVAL-0125,H09,Le Meridien Dhaka,Dhaka,4,PTR-021,Regional distributor,poultry & meat,Annual contract,Fire safety NOC only,18,1.0,20,1,4,4,5,5,6,5,4,3,3.0,4.0,7,6.0,Remained same
+EVAL-0126,H09,Le Meridien Dhaka,Dhaka,4,VGT-006,Local market vendor,fresh vegetables & fruits,Monthly rolling,,36,2.0,20,0,3,1,3,6,4,4,4,4,3.0,2.0,2,4.0,Discontinued
+EVAL-0127,H09,Le Meridien Dhaka,Dhaka,4,FSH-004,National brand,fresh fish & seafood,Annual contract,BSTI certified,6,1.0,50,0,5,4,5,5,4,6,6,5,4.0,,2,2.0,Remained same
+EVAL-0128,H09,Le Meridien Dhaka,Dhaka,4,BKD-011,Regional distributor,bakery & dairy,Monthly rolling,Uncertified,18,4.2,100,0,3,2,1,6,4,4,3,7,4.0,2.0,4,5.0,Discontinued
+EVAL-0129,H09,Le Meridien Dhaka,Dhaka,4,PTR-023,Regional distributor,poultry & meat,Monthly rolling,BSTI certified,18,1.0,20,1,5,7,6,4,2,7,7,6,4.0,5.0,4,5.0,Increased
+EVAL-0130,H09,Le Meridien Dhaka,Dhaka,4,GAT-008,Regional distributor,guest amenities & toiletries,Annual contract,,60,6.4,50,0,4,4,1,4,4,6,6,4,3.0,2.0,1,3.0,Discontinued
+EVAL-0131,H09,Le Meridien Dhaka,Dhaka,4,FSH-029,Local market vendor,fresh fish & seafood,Annual contract,Halal certified,36,1.0,50,0,2,2,2,3,5,6,2,4,2.0,1.0,3,1.0,Discontinued
+EVAL-0132,H09,Le Meridien Dhaka,Dhaka,4,LIN-006,Local market vendor,linen & textiles,Annual contract,Uncertified,18,3.0,200,3,4,5,5,4,1,6,5,6,3.0,2.0,4,4.0,Decreased
+EVAL-0133,H10,Hotel Golden Deer Dhaka,Dhaka,3,HKC-001,Regional distributor,housekeeping chemicals,Annual contract,Fire safety NOC only,24,5.0,50,3,3,4,6,5,5,3,3,4,3.0,5.0,6,1.0,Decreased
+EVAL-0134,H10,Hotel Golden Deer Dhaka,Dhaka,3,LIN-008,Regional distributor,linen & textiles,Annual contract,Uncertified,48,6.0,100,3,6,4,4,3,4,5,5,7,1.0,4.0,2,2.0,Decreased
+EVAL-0135,H10,Hotel Golden Deer Dhaka,Dhaka,3,PKG-006,National brand,packaging & disposables,,BSTI certified,18,8.4,100,4,7,5,5,4,6,7,6,7,4.0,4.0,3,3.0,Discontinued
+EVAL-0136,H10,Hotel Golden Deer Dhaka,Dhaka,3,PTR-017,National brand,poultry & meat,Annual contract,Halal certified,6,1.0,10,1,7,6,6,7,7,6,5,4,3.0,3.0,5,4.0,Increased
+EVAL-0137,H10,Hotel Golden Deer Dhaka,Dhaka,3,BKD-008,Regional distributor,bakery & dairy,Spot purchase,Uncertified,6,4.1,100,0,5,4,4,6,2,4,2,5,4.0,6.0,6,7.0,Remained same
+EVAL-0138,H10,Hotel Golden Deer Dhaka,Dhaka,3,DRS-003,Local market vendor,dry ration & spices,Annual contract,BSTI certified,36,2.0,200,1,2,3,2,1,1,3,7,6,4.0,4.0,1,3.0,Discontinued
+EVAL-0139,H10,Hotel Golden Deer Dhaka,Dhaka,3,VGT-005,National brand,fresh vegetables & fruits,Annual contract,BSTI certified,60,1.0,50,0,4,5,6,5,5,5,7,4,5.0,4.0,4,7.0,Remained same
+EVAL-0140,H10,Hotel Golden Deer Dhaka,Dhaka,3,FSH-023,Local market vendor,fresh fish & seafood,Monthly rolling,Uncertified,24,1.0,50,3,4,4,5,2,6,3,4,3,2.0,3.0,7,3.0,Decreased
+EVAL-0141,H10,Hotel Golden Deer Dhaka,Dhaka,3,PTR-012,National brand,poultry & meat,Annual contract,BSTI certified,18,3.0,50,1,6,7,6,3,6,4,2,4,2.0,1.0,4,1.0,Increased
+EVAL-0142,H10,Hotel Golden Deer Dhaka,Dhaka,3,BKD-015,Local market vendor,bakery & dairy,Annual contract,BSTI certified,36,2.0,200,1,3,5,5,3,4,3,5,4,4.0,3.0,5,7.0,Decreased
+EVAL-0143,H10,Hotel Golden Deer Dhaka,Dhaka,3,PTR-004,Local market vendor,poultry & meat,Monthly rolling,Halal certified,48,1.0,50,1,3,1,1,3,3,6,3,5,2.0,1.0,1,1.0,Discontinued
+EVAL-0144,H10,Hotel Golden Deer Dhaka,Dhaka,3,LIN-003,Local market vendor,linen & textiles,Annual contract,,24,1.0,200,1,3,3,4,7,7,5,4,3,3.0,4.0,3,3.0,Decreased
+EVAL-0145,H11,Hotel Purbani International,Dhaka,3,PKG-001,Local market vendor,packaging & disposables,Seasonal contract,Fire safety NOC only,24,3.0,500,0,3,3,1,2,4,3,4,2,3.0,1.0,3,3.0,Discontinued
+EVAL-0146,H11,Hotel Purbani International,Dhaka,3,PKG-003,Local market vendor,packaging & disposables,Annual contract,Uncertified,24,2.0,100,2,4,1,3,7,3,3,1,2,1.0,2.0,3,3.0,Discontinued
+EVAL-0147,H11,Hotel Purbani International,Dhaka,3,DRS-009,Regional distributor,dry ration & spices,Annual contract,BSTI certified,36,4.1,500,0,7,5,5,7,7,5,4,2,3.0,2.0,1,3.0,Increased
+EVAL-0148,H11,Hotel Purbani International,Dhaka,3,VGT-006,Local market vendor,fresh vegetables & fruits,Spot purchase,Uncertified,18,2.0,20,5,5,5,3,4,4,5,5,6,1.0,2.0,2,1.0,Discontinued
+EVAL-0149,H11,Hotel Purbani International,Dhaka,3,VGT-013,Local market vendor,fresh vegetables & fruits,Annual contract,Uncertified,12,2.0,20,1,5,2,6,5,6,3,6,7,3.0,5.0,4,2.0,Discontinued
+EVAL-0150,H11,Hotel Purbani International,Dhaka,3,FSH-004,National brand,fresh fish & seafood,Monthly rolling,BGMEA/BKMEA approved,12,1.0,10,3,5,3,6,5,3,6,5,6,5.0,7.0,7,5.0,Decreased
+EVAL-0151,H11,Hotel Purbani International,Dhaka,3,HKC-001,Regional distributor,housekeeping chemicals,Annual contract,Fire safety NOC only,36,5.0,50,0,3,6,5,4,1,6,4,4,3.0,2.0,3,3.0,Remained same
+EVAL-0152,H11,Hotel Purbani International,Dhaka,3,DRS-005,National brand,dry ration & spices,Annual contract,Fire safety NOC only,60,3.2,50,0,3,3,4,7,7,5,4,7,5.0,5.0,4,3.0,Remained same
+EVAL-0153,H11,Hotel Purbani International,Dhaka,3,LIN-001,Regional distributor,linen & textiles,Annual contract,BSTI certified,24,3.9,50,2,7,5,6,5,5,4,4,4,5.0,6.0,5,3.0,Increased
+EVAL-0154,H11,Hotel Purbani International,Dhaka,3,FSH-021,Local market vendor,fresh fish & seafood,Monthly rolling,Uncertified,6,1.0,50,0,3,4,5,3,6,5,7,5,1.0,1.0,3,4.0,Remained same
+EVAL-0155,H11,Hotel Purbani International,Dhaka,3,HKC-006,Local market vendor,housekeeping chemicals,Monthly rolling,Halal certified,36,1.0,100,0,4,7,4,6,7,5,4,6,2.0,5.0,3,2.0,Remained same
+EVAL-0156,H11,Hotel Purbani International,Dhaka,3,BKD-007,National brand,bakery & dairy,Annual contract,Fire safety NOC only,24,7.1,50,0,7,6,7,1,4,5,3,4,6.0,7.0,4,1.0,Increased
+EVAL-0157,H12,Hotel Orchard Plaza,Dhaka,3,VGT-016,Local market vendor,fresh vegetables & fruits,Monthly rolling,Uncertified,12,1.0,100,3,3,3,4,2,3,5,5,4,5.0,2.0,1,,Discontinued
+EVAL-0158,H12,Hotel Orchard Plaza,Dhaka,3,FSH-014,Local market vendor,fresh fish & seafood,Seasonal contract,BSTI certified,36,2.0,5,1,2,3,5,4,5,2,2,3,7.0,5.0,5,4.0,Decreased
+EVAL-0159,H12,Hotel Orchard Plaza,Dhaka,3,HKC-010,Regional distributor,housekeeping chemicals,Monthly rolling,BSTI certified,60,3.7,50,1,6,6,6,3,4,6,4,4,1.0,3.0,5,2.0,Increased
+EVAL-0160,H12,Hotel Orchard Plaza,Dhaka,3,DRS-014,Regional distributor,dry ration & spices,Annual contract,Halal certified,48,4.8,100,1,5,3,3,2,5,3,4,5,6.0,4.0,4,,Decreased
+EVAL-0161,H12,Hotel Orchard Plaza,Dhaka,3,VGT-017,Regional distributor,fresh vegetables & fruits,Annual contract,BGMEA/BKMEA approved,24,1.0,50,0,3,3,3,3,5,2,3,2,5.0,4.0,2,5.0,Discontinued
+EVAL-0162,H12,Hotel Orchard Plaza,Dhaka,3,BKD-004,Local market vendor,bakery & dairy,Annual contract,Halal certified,6,2.0,50,0,4,4,4,5,4,1,2,2,,2.0,4,3.0,Decreased
+EVAL-0163,H12,Hotel Orchard Plaza,Dhaka,3,FSH-032,National brand,fresh fish & seafood,Monthly rolling,Halal certified,24,1.0,5,0,4,4,5,5,4,5,6,6,3.0,7.0,4,,Remained same
+EVAL-0164,H12,Hotel Orchard Plaza,Dhaka,3,VGT-001,Local market vendor,fresh vegetables & fruits,Annual contract,Uncertified,6,1.0,100,1,1,1,3,2,4,2,3,3,2.0,3.0,5,,Discontinued
+EVAL-0165,H12,Hotel Orchard Plaza,Dhaka,3,FSH-005,Regional distributor,fresh fish & seafood,Monthly rolling,BGMEA/BKMEA approved,60,1.0,5,2,4,6,6,6,4,6,4,1,3.0,2.0,2,2.0,Remained same
+EVAL-0166,H12,Hotel Orchard Plaza,Dhaka,3,DRS-002,Regional distributor,dry ration & spices,Monthly rolling,Fire safety NOC only,48,4.7,100,1,6,5,6,5,4,7,7,7,2.0,4.0,5,3.0,Increased
+EVAL-0167,H12,Hotel Orchard Plaza,Dhaka,3,GAT-007,Local market vendor,guest amenities & toiletries,Annual contract,Fire safety NOC only,60,,50,1,5,3,5,5,5,4,7,6,5.0,3.0,2,3.0,Remained same
+EVAL-0168,H12,Hotel Orchard Plaza,Dhaka,3,DRS-008,Local market vendor,dry ration & spices,Annual contract,Fire safety NOC only,12,2.0,200,0,4,1,4,3,1,2,3,4,5.0,6.0,4,4.0,Discontinued
+EVAL-0169,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,DRS-014,Regional distributor,dry ration & spices,Annual contract,Halal certified,36,6.8,200,1,5,2,4,4,4,3,3,1,3.0,1.0,1,1.0,Discontinued
+EVAL-0170,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,FSH-021,Local market vendor,fresh fish & seafood,Spot purchase,Fire safety NOC only,24,2.0,50,3,3,2,4,3,3,6,6,5,4.0,4.0,4,4.0,Discontinued
+EVAL-0171,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,VGT-008,Local market vendor,fresh vegetables & fruits,Annual contract,BSTI certified,24,2.0,100,2,6,6,7,6,6,1,2,1,1.0,2.0,1,,Remained same
+EVAL-0172,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,HKC-010,Regional distributor,housekeeping chemicals,Monthly rolling,BGMEA/BKMEA approved,24,6.0,50,2,4,5,5,4,6,4,5,7,3.0,5.0,4,2.0,Decreased
+EVAL-0173,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,PTR-021,Regional distributor,poultry & meat,Monthly rolling,Halal certified,24,3.0,20,0,4,7,7,6,5,5,7,6,7.0,7.0,6,7.0,Increased
+EVAL-0174,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,FSH-033,Regional distributor,fresh fish & seafood,Annual contract,Uncertified,24,1.0,50,0,5,3,3,4,7,3,5,3,1.0,1.0,1,2.0,Discontinued
+EVAL-0175,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,DRS-004,Regional distributor,dry ration & spices,Annual contract,BSTI certified,24,5.4,50,0,5,6,5,3,3,5,5,5,1.0,3.0,3,1.0,Remained same
+EVAL-0176,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,PTR-004,Local market vendor,poultry & meat,Annual contract,Uncertified,6,1.0,100,1,1,4,3,5,2,6,3,4,3.0,2.0,4,7.0,Decreased
+EVAL-0177,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,PKG-005,Regional distributor,packaging & disposables,Spot purchase,Halal certified,12,5.1,100,1,6,6,6,4,3,3,6,6,,6.0,3,5.0,Remained same
+EVAL-0178,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,DRS-011,Local market vendor,dry ration & spices,,Halal certified,48,4.0,50,1,5,7,6,7,7,5,5,6,5.0,3.0,4,4.0,Remained same
+EVAL-0179,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,LIN-003,Local market vendor,linen & textiles,Seasonal contract,Uncertified,6,3.0,20,3,3,3,3,4,3,3,3,3,1.0,1.0,2,1.0,Discontinued
+EVAL-0180,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,PTR-013,Regional distributor,poultry & meat,Annual contract,BGMEA/BKMEA approved,48,,100,0,3,6,7,4,2,6,6,4,,,4,1.0,Remained same
+EVAL-0181,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,DRS-013,National brand,dry ration & spices,Annual contract,BSTI certified,60,6.4,500,2,5,5,5,3,5,7,7,7,2.0,5.0,4,2.0,Remained same
+EVAL-0182,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,FSH-031,Regional distributor,fresh fish & seafood,Annual contract,Halal certified,48,1.0,10,1,3,4,5,2,3,5,7,6,4.0,1.0,2,4.0,Decreased
+EVAL-0183,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,BKD-011,Regional distributor,bakery & dairy,Annual contract,Halal certified,24,5.0,100,0,6,5,5,6,4,7,5,4,3.0,,5,2.0,Remained same
+EVAL-0184,H13,Long Beach Hotel Cox Bazar,Cox's Bazar,5,BKD-015,Local market vendor,bakery & dairy,Annual contract,Fire safety NOC only,24,2.0,100,1,7,6,7,5,2,7,4,5,5.0,5.0,5,3.0,Increased
+EVAL-0185,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,FSH-010,Regional distributor,fresh fish & seafood,Seasonal contract,Halal certified,12,2.0,20,2,6,6,4,6,5,5,4,5,3.0,7.0,6,7.0,Remained same
+EVAL-0186,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,FSH-027,Regional distributor,fresh fish & seafood,Annual contract,Halal certified,48,1.0,5,1,4,5,5,4,7,2,4,4,1.0,3.0,2,,Decreased
+EVAL-0187,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,GAT-001,Regional distributor,guest amenities & toiletries,Seasonal contract,BGMEA/BKMEA approved,36,5.8,50,0,3,3,4,3,5,4,2,3,1.0,,2,1.0,Decreased
+EVAL-0188,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,PTR-010,National brand,poultry & meat,Seasonal contract,Fire safety NOC only,6,,100,0,4,4,3,3,1,6,3,5,5.0,4.0,6,3.0,Decreased
+EVAL-0189,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,HKC-008,Local market vendor,housekeeping chemicals,Annual contract,BSTI certified,18,2.0,10,3,4,5,4,3,3,1,1,1,6.0,7.0,7,6.0,Decreased
+EVAL-0190,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,FSH-023,Local market vendor,fresh fish & seafood,Annual contract,Uncertified,12,1.0,50,0,3,5,5,3,5,1,3,3,5.0,,3,,Decreased
+EVAL-0191,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,PTR-021,Regional distributor,poultry & meat,Annual contract,Uncertified,84,2.0,20,1,3,4,6,4,1,4,2,2,1.0,2.0,2,4.0,Decreased
+EVAL-0192,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,HKC-004,Regional distributor,housekeeping chemicals,Annual contract,Halal certified,6,6.4,20,0,6,5,2,4,5,5,7,5,2.0,,1,,Discontinued
+EVAL-0193,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,LIN-004,National brand,linen & textiles,,BGMEA/BKMEA approved,36,6.3,50,1,4,3,2,3,6,3,4,5,3.0,5.0,1,3.0,Discontinued
+EVAL-0194,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,BKD-002,Local market vendor,bakery & dairy,Annual contract,Uncertified,36,4.0,200,0,5,7,4,5,5,3,4,3,4.0,3.0,4,6.0,Decreased
+EVAL-0195,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,LIN-001,Regional distributor,linen & textiles,Annual contract,BSTI certified,36,5.4,200,2,5,5,7,6,6,3,4,2,7.0,2.0,6,4.0,Remained same
+EVAL-0196,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,FSH-028,Local market vendor,fresh fish & seafood,Monthly rolling,,60,1.0,50,1,4,5,5,6,2,3,4,2,3.0,3.0,5,3.0,Decreased
+EVAL-0197,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,BKD-003,Local market vendor,bakery & dairy,Monthly rolling,Halal certified,24,2.0,50,0,3,1,3,2,2,2,4,2,7.0,1.0,2,6.0,Discontinued
+EVAL-0198,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,VGT-013,Local market vendor,fresh vegetables & fruits,Spot purchase,BSTI certified,12,2.0,20,1,4,5,3,2,3,4,5,5,4.0,,3,3.0,Decreased
+EVAL-0199,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,BKD-007,National brand,bakery & dairy,Monthly rolling,Halal certified,36,8.4,200,1,7,7,6,7,4,5,5,4,7.0,6.0,7,7.0,Increased
+EVAL-0200,H14,Ocean Paradise Hotel & Resort,Cox's Bazar,5,LIN-008,Regional distributor,linen & textiles,Seasonal contract,BGMEA/BKMEA approved,12,3.7,100,0,4,2,4,4,5,2,1,4,2.0,2.0,2,2.0,Discontinued
+EVAL-0201,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,PTR-010,National brand,poultry & meat,Seasonal contract,BSTI certified,12,2.0,10,0,3,6,6,5,5,4,4,6,4.0,6.0,3,2.0,Remained same
+EVAL-0202,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,PTR-023,Regional distributor,poultry & meat,Annual contract,BSTI certified,48,,10,2,5,5,4,4,4,4,4,3,3.0,1.0,1,3.0,Decreased
+EVAL-0203,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,VGT-002,National brand,fresh vegetables & fruits,Seasonal contract,Uncertified,36,1.0,100,0,7,7,7,5,3,7,7,5,,6.0,4,3.0,Increased
+EVAL-0204,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,BKD-014,National brand,bakery & dairy,Seasonal contract,Fire safety NOC only,48,8.4,100,3,4,5,4,4,4,3,1,4,4.0,7.0,5,1.0,Decreased
+EVAL-0205,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,PKG-005,Regional distributor,packaging & disposables,Seasonal contract,Halal certified,24,6.5,100,1,1,2,2,4,5,6,5,6,3.0,5.0,5,3.0,Discontinued
+EVAL-0206,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,BKD-017,National brand,bakery & dairy,Seasonal contract,BSTI certified,48,7.5,200,3,3,3,1,7,5,2,3,3,4.0,5.0,4,2.0,Discontinued
+EVAL-0207,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,DRS-002,Regional distributor,dry ration & spices,Spot purchase,Fire safety NOC only,36,4.2,50,1,4,7,6,5,4,3,2,2,4.0,5.0,7,5.0,Remained same
+EVAL-0208,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,FSH-017,Regional distributor,fresh fish & seafood,Monthly rolling,Halal certified,18,3.0,50,0,2,3,1,6,3,5,3,3,1.0,1.0,4,2.0,Discontinued
+EVAL-0209,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,FSH-026,National brand,fresh fish & seafood,Annual contract,BGMEA/BKMEA approved,18,,10,0,6,6,4,5,5,7,7,7,4.0,5.0,5,5.0,Increased
+EVAL-0210,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,FSH-007,Regional distributor,fresh fish & seafood,Seasonal contract,,18,2.0,50,0,5,6,4,3,2,2,2,4,5.0,,2,,Remained same
+EVAL-0211,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,HKC-003,Local market vendor,housekeeping chemicals,Monthly rolling,Halal certified,6,1.0,100,1,4,2,3,6,6,3,7,3,3.0,1.0,1,4.0,Discontinued
+EVAL-0212,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,PTR-007,National brand,poultry & meat,Seasonal contract,BGMEA/BKMEA approved,36,2.0,50,0,7,7,6,1,3,6,6,5,1.0,2.0,4,4.0,Increased
+EVAL-0213,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,BKD-012,Local market vendor,bakery & dairy,Annual contract,Uncertified,18,1.0,50,1,2,2,3,2,7,6,5,7,,2.0,3,1.0,Discontinued
+EVAL-0214,H15,Royal Tulip Sea Pearl Beach Resort,Cox's Bazar,4,FSH-001,National brand,fresh fish & seafood,Seasonal contract,BSTI certified,24,,10,0,7,6,6,6,5,3,4,7,2.0,1.0,3,2.0,Increased
+EVAL-0215,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,HKC-001,Regional distributor,housekeeping chemicals,Annual contract,BSTI certified,48,3.8,20,3,4,4,2,6,4,4,5,3,3.0,2.0,3,3.0,Discontinued
+EVAL-0216,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,FSH-001,National brand,fresh fish & seafood,Seasonal contract,BSTI certified,12,1.0,10,2,7,5,7,3,6,4,4,6,1.0,3.0,2,4.0,Increased
+EVAL-0217,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,FSH-002,Local market vendor,fresh fish & seafood,Seasonal contract,Uncertified,24,1.0,20,2,3,5,7,7,7,3,6,6,5.0,1.0,4,,Remained same
+EVAL-0218,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,FSH-032,National brand,fresh fish & seafood,Annual contract,Halal certified,24,1.0,20,2,5,4,4,7,7,6,6,5,7.0,4.0,6,4.0,Remained same
+EVAL-0219,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,VGT-001,Local market vendor,fresh vegetables & fruits,Annual contract,Uncertified,36,3.0,100,4,2,2,3,3,4,5,6,6,6.0,4.0,5,5.0,Discontinued
+EVAL-0220,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,LIN-007,Regional distributor,linen & textiles,Seasonal contract,BGMEA/BKMEA approved,24,3.8,50,1,2,4,4,4,3,5,5,4,,,4,6.0,Decreased
+EVAL-0221,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,LIN-012,Regional distributor,linen & textiles,Monthly rolling,Uncertified,12,6.0,50,0,2,1,2,4,5,6,7,4,3.0,4.0,4,5.0,Discontinued
+EVAL-0222,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,GAT-004,Local market vendor,guest amenities & toiletries,Annual contract,Fire safety NOC only,60,4.0,100,2,1,2,2,6,3,1,2,1,5.0,5.0,4,2.0,Discontinued
+EVAL-0223,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,DRS-014,Regional distributor,dry ration & spices,Seasonal contract,Halal certified,48,5.3,200,1,4,5,6,2,4,7,6,7,2.0,3.0,5,1.0,Increased
+EVAL-0224,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,VGT-009,Regional distributor,fresh vegetables & fruits,Seasonal contract,Fire safety NOC only,36,1.0,50,0,5,4,6,3,4,7,5,6,7.0,5.0,6,5.0,Remained same
+EVAL-0225,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,FSH-019,Regional distributor,fresh fish & seafood,Monthly rolling,BSTI certified,84,2.0,10,0,4,6,3,6,6,3,5,5,3.0,3.0,4,1.0,Remained same
+EVAL-0226,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,BKD-012,Local market vendor,bakery & dairy,,Uncertified,60,1.0,200,0,1,3,1,1,1,3,5,4,3.0,2.0,5,4.0,Discontinued
+EVAL-0227,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,BKD-014,National brand,bakery & dairy,Annual contract,BSTI certified,24,7.3,200,1,7,5,6,6,3,4,4,6,6.0,4.0,4,2.0,Remained same
+EVAL-0228,H16,Hotel Sayeman Beach Resort,Cox's Bazar,4,HKC-011,Regional distributor,housekeeping chemicals,Monthly rolling,Halal certified,36,3.6,50,4,7,5,4,5,7,5,7,6,5.0,4.0,4,4.0,Discontinued
+EVAL-0229,H17,Cox Today Hotel,Cox's Bazar,4,DRS-014,Regional distributor,dry ration & spices,Annual contract,Uncertified,18,5.8,100,3,3,3,4,5,2,7,7,7,6.0,3.0,5,,Decreased
+EVAL-0230,H17,Cox Today Hotel,Cox's Bazar,4,VGT-005,National brand,fresh vegetables & fruits,Monthly rolling,Halal certified,48,2.0,20,2,6,7,7,4,7,4,5,5,2.0,2.0,3,,Increased
+EVAL-0231,H17,Cox Today Hotel,Cox's Bazar,4,PKG-005,Regional distributor,packaging & disposables,Annual contract,Halal certified,24,,500,2,5,3,5,4,4,5,4,5,3.0,2.0,4,5.0,Remained same
+EVAL-0232,H17,Cox Today Hotel,Cox's Bazar,4,VGT-010,Regional distributor,fresh vegetables & fruits,Annual contract,Halal certified,12,2.0,100,0,3,4,5,5,5,7,5,3,1.0,3.0,2,4.0,Remained same
+EVAL-0233,H17,Cox Today Hotel,Cox's Bazar,4,DRS-011,Local market vendor,dry ration & spices,Spot purchase,BSTI certified,12,2.0,200,0,6,5,2,3,4,3,3,3,7.0,6.0,4,4.0,Discontinued
+EVAL-0234,H17,Cox Today Hotel,Cox's Bazar,4,FSH-003,Local market vendor,fresh fish & seafood,Monthly rolling,Halal certified,6,1.0,20,0,4,5,6,3,2,4,5,3,7.0,,3,4.0,Remained same
+EVAL-0235,H17,Cox Today Hotel,Cox's Bazar,4,VGT-013,Local market vendor,fresh vegetables & fruits,Monthly rolling,Halal certified,12,1.0,50,1,3,4,6,3,2,5,5,3,2.0,7.0,6,1.0,Decreased
+EVAL-0236,H17,Cox Today Hotel,Cox's Bazar,4,LIN-009,Local market vendor,linen & textiles,Spot purchase,Uncertified,48,3.0,200,0,7,5,5,3,2,3,3,1,6.0,4.0,5,4.0,Remained same
+EVAL-0237,H17,Cox Today Hotel,Cox's Bazar,4,DRS-009,Regional distributor,dry ration & spices,Monthly rolling,BGMEA/BKMEA approved,36,3.6,50,3,7,5,5,4,6,3,3,3,4.0,5.0,5,1.0,Remained same
+EVAL-0238,H17,Cox Today Hotel,Cox's Bazar,4,PTR-017,National brand,poultry & meat,Monthly rolling,BSTI certified,24,1.0,20,1,5,5,6,5,5,6,7,4,4.0,3.0,3,4.0,Remained same
+EVAL-0239,H17,Cox Today Hotel,Cox's Bazar,4,LIN-010,Local market vendor,linen & textiles,Annual contract,Uncertified,12,1.0,50,1,3,3,2,5,5,5,3,3,4.0,2.0,4,4.0,Discontinued
+EVAL-0240,H17,Cox Today Hotel,Cox's Bazar,4,VGT-012,National brand,fresh vegetables & fruits,Seasonal contract,BGMEA/BKMEA approved,6,2.0,20,0,6,6,6,6,6,4,4,4,5.0,1.0,3,4.0,Increased
+EVAL-0241,H17,Cox Today Hotel,Cox's Bazar,4,PTR-005,Regional distributor,poultry & meat,Monthly rolling,Fire safety NOC only,6,1.0,10,0,3,4,3,5,4,4,3,3,2.0,1.0,1,1.0,Decreased
+EVAL-0242,H17,Cox Today Hotel,Cox's Bazar,4,VGT-008,Local market vendor,fresh vegetables & fruits,Annual contract,BSTI certified,18,3.0,20,4,6,6,5,2,3,5,6,6,4.0,5.0,5,1.0,Discontinued
+EVAL-0243,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,FSH-017,Regional distributor,fresh fish & seafood,Annual contract,BGMEA/BKMEA approved,12,,10,1,4,6,6,5,5,6,6,5,1.0,3.0,3,,Remained same
+EVAL-0244,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,FSH-032,National brand,fresh fish & seafood,Spot purchase,BGMEA/BKMEA approved,36,1.0,50,1,6,5,6,5,4,6,6,6,3.0,2.0,6,4.0,Increased
+EVAL-0245,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,FSH-029,Local market vendor,fresh fish & seafood,Spot purchase,Uncertified,12,3.0,10,2,5,6,4,2,3,5,6,4,6.0,6.0,4,5.0,Remained same
+EVAL-0246,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,PTR-012,National brand,poultry & meat,Annual contract,Halal certified,18,1.0,100,3,7,6,6,3,5,4,7,7,3.0,5.0,2,6.0,Increased
+EVAL-0247,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,LIN-010,Local market vendor,linen & textiles,Annual contract,Halal certified,60,4.0,20,1,3,2,5,7,5,6,5,6,2.0,4.0,6,3.0,Discontinued
+EVAL-0248,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,PKG-005,Regional distributor,packaging & disposables,Seasonal contract,Uncertified,18,6.1,100,0,3,1,3,6,5,3,6,7,3.0,2.0,3,4.0,Discontinued
+EVAL-0249,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,HKC-001,Regional distributor,housekeeping chemicals,Seasonal contract,Uncertified,36,3.2,10,0,5,4,7,5,5,3,4,4,6.0,2.0,4,5.0,Remained same
+EVAL-0250,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,KEM-002,Regional distributor,housekeeping chemicals,Annual contract,BSTI certified,48,5.0,1,3,4,2,4,3,4,4,5,5,1.0,3.0,4,3.0,Discontinued
+EVAL-0251,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,BKD-013,Regional distributor,bakery & dairy,Monthly rolling,Halal certified,24,7.2,200,0,7,3,4,5,7,3,3,4,6.0,5.0,7,3.0,Remained same
+EVAL-0252,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,FSH-007,Regional distributor,fresh fish & seafood,Seasonal contract,Halal certified,24,1.0,5,0,3,4,4,1,6,3,7,5,2.0,4.0,4,3.0,Decreased
+EVAL-0253,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,GAT-008,Regional distributor,guest amenities & toiletries,Spot purchase,BSTI certified,48,2.8,100,1,2,4,5,4,3,3,4,4,6.0,5.0,5,5.0,Decreased
+EVAL-0254,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,BKD-002,Local market vendor,bakery & dairy,Monthly rolling,Fire safety NOC only,6,1.0,50,1,4,6,3,2,4,4,7,7,,5.0,4,4.0,Decreased
+EVAL-0255,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,PTR-003,National brand,poultry & meat,Annual contract,BSTI certified,84,1.0,20,0,6,6,6,5,4,4,7,6,2.0,5.0,5,3.0,Increased
+EVAL-0256,H18,Seagull Hotel Cox Bazar,Cox's Bazar,4,DRS-010,Local market vendor,dry ration & spices,,Fire safety NOC only,3,2.0,50,2,6,5,4,3,2,5,7,5,2.0,4.0,3,5.0,Decreased
+EVAL-0257,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,BKD-009,National brand,bakery & dairy,Spot purchase,BSTI certified,6,10.6,50,0,7,6,5,3,5,6,5,4,,2.0,4,6.0,Remained same
+EVAL-0258,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,VGT-006,Local market vendor,fresh vegetables & fruits,Monthly rolling,Fire safety NOC only,12,3.0,50,1,3,3,4,1,5,3,5,6,,4.0,3,2.0,Decreased
+EVAL-0259,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,VGT-010,Regional distributor,fresh vegetables & fruits,Annual contract,BSTI certified,12,1.0,100,2,7,5,7,1,1,3,2,5,5.0,5.0,6,7.0,Remained same
+EVAL-0260,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,PTR-012,National brand,poultry & meat,Annual contract,BSTI certified,24,1.0,10,0,5,4,4,3,5,6,4,5,5.0,3.0,2,7.0,Remained same
+EVAL-0261,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,LIN-009,Local market vendor,linen & textiles,Annual contract,Fire safety NOC only,24,4.0,20,1,4,6,5,6,7,2,2,4,4.0,3.0,3,4.0,Remained same
+EVAL-0262,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,VGT-002,National brand,fresh vegetables & fruits,Annual contract,Uncertified,12,1.0,20,4,5,6,6,2,4,4,4,5,5.0,4.0,2,2.0,Discontinued
+EVAL-0263,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,VGT-011,Regional distributor,fresh vegetables & fruits,Seasonal contract,Uncertified,36,2.0,20,1,4,2,2,2,1,4,5,6,3.0,5.0,7,4.0,Discontinued
+EVAL-0264,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,PTR-003,National brand,poultry & meat,Annual contract,BSTI certified,12,,100,1,5,4,4,5,4,3,4,4,2.0,4.0,4,1.0,Remained same
+EVAL-0265,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,GAT-005,Regional distributor,guest amenities & toiletries,Annual contract,Halal certified,36,6.2,50,4,3,4,4,5,3,5,6,6,2.0,2.0,3,1.0,Discontinued
+EVAL-0266,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,DRS-012,Regional distributor,dry ration & spices,Annual contract,Halal certified,84,3.6,50,1,5,4,5,4,4,7,6,6,6.0,3.0,4,3.0,Remained same
+EVAL-0267,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,GAT-010,Regional distributor,guest amenities & toiletries,Annual contract,Uncertified,48,7.4,100,2,6,7,6,3,5,3,3,2,4.0,5.0,3,3.0,Remained same
+EVAL-0268,H19,Hotel Coral Reef Cox Bazar,Cox's Bazar,3,PTR-020,Local market vendor,poultry & meat,Spot purchase,Halal certified,24,2.0,100,1,4,5,5,5,3,4,5,4,5.0,,5,7.0,Remained same
+EVAL-0269,H20,Beach Palace Hotel,Cox's Bazar,3,FSH-012,Local market vendor,fresh fish & seafood,Seasonal contract,Uncertified,36,1.0,10,0,1,2,1,3,4,3,5,4,4.0,3.0,3,4.0,Discontinued
+EVAL-0270,H20,Beach Palace Hotel,Cox's Bazar,3,HKC-008,Local market vendor,housekeeping chemicals,Annual contract,Uncertified,18,2.0,20,0,3,1,2,4,3,2,4,3,1.0,1.0,4,,Discontinued
+EVAL-0271,H20,Beach Palace Hotel,Cox's Bazar,3,PTR-018,Local market vendor,poultry & meat,Monthly rolling,Halal certified,18,2.0,20,0,4,3,2,1,5,1,2,1,2.0,3.0,4,2.0,Discontinued
+EVAL-0272,H20,Beach Palace Hotel,Cox's Bazar,3,VGT-010,Regional distributor,fresh vegetables & fruits,Annual contract,BGMEA/BKMEA approved,36,3.0,100,1,2,4,2,6,4,4,4,5,7.0,6.0,6,5.0,Discontinued
+EVAL-0273,H20,Beach Palace Hotel,Cox's Bazar,3,HKC-005,Regional distributor,housekeeping chemicals,Annual contract,Uncertified,18,4.7,20,0,2,1,1,4,5,3,5,2,5.0,2.0,4,2.0,Discontinued
+EVAL-0274,H20,Beach Palace Hotel,Cox's Bazar,3,HKC-010,Regional distributor,housekeeping chemicals,Annual contract,Uncertified,24,4.3,10,0,4,3,5,5,6,3,5,3,3.0,1.0,5,4.0,Decreased
+EVAL-0275,H20,Beach Palace Hotel,Cox's Bazar,3,PTR-020,Local market vendor,poultry & meat,Annual contract,BSTI certified,24,1.0,50,1,3,2,4,4,3,2,4,4,4.0,6.0,4,3.0,Discontinued
+EVAL-0276,H20,Beach Palace Hotel,Cox's Bazar,3,KEM-002,Regional distributor,housekeeping chemicals,Seasonal contract,Fire safety NOC only,48,,2,0,7,7,5,7,7,6,7,5,5.0,6.0,7,5.0,Increased
+EVAL-0277,H20,Beach Palace Hotel,Cox's Bazar,3,FSH-032,National brand,fresh fish & seafood,Seasonal contract,BSTI certified,12,1.0,5,1,5,4,7,3,1,5,6,4,7.0,,5,6.0,Increased
+EVAL-0278,H20,Beach Palace Hotel,Cox's Bazar,3,FSH-014,Local market vendor,fresh fish & seafood,Seasonal contract,Uncertified,12,2.0,20,0,5,3,3,3,4,6,4,7,1.0,2.0,1,,Decreased
+EVAL-0279,H20,Beach Palace Hotel,Cox's Bazar,3,PKG-002,Local market vendor,packaging & disposables,Seasonal contract,Halal certified,36,1.0,1000,1,5,7,6,3,3,4,4,2,4.0,6.0,4,4.0,Remained same
+EVAL-0280,H20,Beach Palace Hotel,Cox's Bazar,3,BKD-014,National brand,bakery & dairy,,Uncertified,84,8.4,50,2,4,6,5,3,3,4,6,3,5.0,,4,2.0,Remained same
+EVAL-0281,H21,Radisson Blu Chattogram,Chittagong,5,GAT-009,Local market vendor,guest amenities & toiletries,Annual contract,Halal certified,24,1.0,500,3,5,5,4,5,4,4,5,5,,,3,1.0,Decreased
+EVAL-0282,H21,Radisson Blu Chattogram,Chittagong,5,FSH-023,Local market vendor,fresh fish & seafood,Spot purchase,BSTI certified,36,1.0,50,1,6,5,7,3,5,5,5,6,4.0,4.0,5,5.0,Remained same
+EVAL-0283,H21,Radisson Blu Chattogram,Chittagong,5,PKG-005,Regional distributor,packaging & disposables,Spot purchase,Fire safety NOC only,84,4.2,500,2,6,6,5,7,4,5,3,3,2.0,3.0,3,2.0,Remained same
+EVAL-0284,H21,Radisson Blu Chattogram,Chittagong,5,LIN-012,Regional distributor,linen & textiles,Spot purchase,BSTI certified,24,3.3,200,0,7,5,4,3,4,7,7,2,5.0,3.0,4,7.0,Remained same
+EVAL-0285,H21,Radisson Blu Chattogram,Chittagong,5,PTR-011,National brand,poultry & meat,Annual contract,BGMEA/BKMEA approved,12,1.0,10,1,7,6,5,1,7,4,4,4,3.0,2.0,4,1.0,Remained same
+EVAL-0286,H21,Radisson Blu Chattogram,Chittagong,5,DRS-008,Local market vendor,dry ration & spices,Annual contract,Uncertified,18,4.0,100,0,5,6,5,3,1,1,1,1,,6.0,4,5.0,Decreased
+EVAL-0287,H21,Radisson Blu Chattogram,Chittagong,5,PKG-002,Local market vendor,packaging & disposables,Annual contract,BGMEA/BKMEA approved,36,,500,2,1,6,6,4,2,3,2,2,4.0,3.0,1,2.0,Decreased
+EVAL-0288,H21,Radisson Blu Chattogram,Chittagong,5,BKD-006,National brand,bakery & dairy,Spot purchase,Halal certified,36,,200,2,4,4,4,4,7,5,6,4,2.0,5.0,2,4.0,Decreased
+EVAL-0289,H21,Radisson Blu Chattogram,Chittagong,5,GAT-004,Local market vendor,guest amenities & toiletries,Spot purchase,Uncertified,24,1.0,100,3,7,4,3,5,5,3,4,2,3.0,3.0,3,3.0,Decreased
+EVAL-0290,H21,Radisson Blu Chattogram,Chittagong,5,FSH-033,Regional distributor,fresh fish & seafood,Monthly rolling,Fire safety NOC only,12,1.0,10,1,6,5,5,2,4,5,6,6,5.0,5.0,7,4.0,Remained same
+EVAL-0291,H21,Radisson Blu Chattogram,Chittagong,5,HKC-007,Local market vendor,housekeeping chemicals,Annual contract,Uncertified,36,4.0,50,1,5,5,5,3,3,5,2,5,2.0,1.0,3,2.0,Decreased
+EVAL-0292,H21,Radisson Blu Chattogram,Chittagong,5,GAT-008,Regional distributor,guest amenities & toiletries,Monthly rolling,BGMEA/BKMEA approved,24,2.3,100,1,5,4,4,5,3,3,4,4,7.0,6.0,4,4.0,Remained same
+EVAL-0293,H21,Radisson Blu Chattogram,Chittagong,5,LIN-005,Local market vendor,linen & textiles,Spot purchase,Uncertified,24,4.0,100,3,4,4,4,3,3,4,6,1,3.0,4.0,3,1.0,Decreased
+EVAL-0294,H21,Radisson Blu Chattogram,Chittagong,5,FSH-008,Local market vendor,fresh fish & seafood,Monthly rolling,,6,3.0,10,0,4,7,5,5,6,6,7,5,3.0,6.0,3,4.0,Remained same
+EVAL-0295,H21,Radisson Blu Chattogram,Chittagong,5,PTR-020,Local market vendor,poultry & meat,Seasonal contract,Halal certified,36,1.0,10,2,4,4,6,5,4,5,3,1,3.0,6.0,3,3.0,Decreased
+EVAL-0296,H21,Radisson Blu Chattogram,Chittagong,5,VGT-014,Regional distributor,fresh vegetables & fruits,Seasonal contract,BSTI certified,84,3.0,100,0,5,5,3,3,5,3,4,5,7.0,5.0,7,6.0,Decreased
+EVAL-0297,H22,Hotel Agrabad Chittagong,Chittagong,4,HKC-002,Regional distributor,housekeeping chemicals,Annual contract,BSTI certified,84,6.3,50,2,2,5,3,4,3,6,6,5,4.0,2.0,3,2.0,Decreased
+EVAL-0298,H22,Hotel Agrabad Chittagong,Chittagong,4,FSH-001,National brand,fresh fish & seafood,Annual contract,BSTI certified,60,1.0,20,0,7,7,7,7,5,6,3,7,7.0,3.0,5,6.0,Increased
+EVAL-0299,H22,Hotel Agrabad Chittagong,Chittagong,4,BKD-001,Regional distributor,bakery & dairy,Seasonal contract,Uncertified,12,2.2,50,3,4,4,3,7,6,4,7,5,2.0,4.0,5,5.0,Decreased
+EVAL-0300,H22,Hotel Agrabad Chittagong,Chittagong,4,BKD-016,Local market vendor,bakery & dairy,Monthly rolling,Uncertified,60,4.0,50,3,1,2,2,4,3,2,7,4,1.0,1.0,1,3.0,Discontinued
+EVAL-0301,H22,Hotel Agrabad Chittagong,Chittagong,4,PKG-002,Local market vendor,packaging & disposables,Annual contract,,12,2.0,200,4,3,3,3,3,4,5,5,4,3.0,6.0,3,3.0,Discontinued
+EVAL-0302,H22,Hotel Agrabad Chittagong,Chittagong,4,FSH-022,Regional distributor,fresh fish & seafood,Spot purchase,BGMEA/BKMEA approved,6,1.0,50,1,3,2,2,5,5,6,2,4,3.0,3.0,3,3.0,Discontinued
+EVAL-0303,H22,Hotel Agrabad Chittagong,Chittagong,4,GAT-010,Regional distributor,guest amenities & toiletries,Seasonal contract,Halal certified,24,5.9,500,0,4,3,5,3,4,5,7,6,4.0,5.0,2,2.0,Remained same
+EVAL-0304,H22,Hotel Agrabad Chittagong,Chittagong,4,VGT-005,National brand,fresh vegetables & fruits,Annual contract,BSTI certified,36,1.0,50,0,5,5,4,4,6,7,7,5,2.0,4.0,7,5.0,Remained same
+EVAL-0305,H22,Hotel Agrabad Chittagong,Chittagong,4,LIN-011,Local market vendor,linen & textiles,Monthly rolling,Fire safety NOC only,24,3.0,20,0,5,5,5,3,1,7,6,4,2.0,3.0,2,5.0,Remained same
+EVAL-0306,H22,Hotel Agrabad Chittagong,Chittagong,4,GAT-002,National brand,guest amenities & toiletries,Monthly rolling,Fire safety NOC only,24,8.6,200,2,7,7,7,4,4,3,4,4,6.0,5.0,6,5.0,Increased
+EVAL-0307,H22,Hotel Agrabad Chittagong,Chittagong,4,PTR-008,Regional distributor,poultry & meat,Spot purchase,BSTI certified,60,2.0,100,0,6,4,4,3,4,1,3,1,5.0,7.0,3,4.0,Decreased
+EVAL-0308,H22,Hotel Agrabad Chittagong,Chittagong,4,PKG-006,National brand,packaging & disposables,Seasonal contract,BGMEA/BKMEA approved,36,3.6,100,3,3,3,6,7,7,5,5,7,5.0,5.0,3,3.0,Decreased
+EVAL-0309,H22,Hotel Agrabad Chittagong,Chittagong,4,DRS-007,Regional distributor,dry ration & spices,Annual contract,BSTI certified,24,2.0,100,2,5,5,6,7,3,5,5,5,2.0,4.0,4,1.0,Remained same
+EVAL-0310,H22,Hotel Agrabad Chittagong,Chittagong,4,VGT-001,Local market vendor,fresh vegetables & fruits,Annual contract,Uncertified,36,1.0,20,0,3,5,4,1,2,3,5,3,5.0,1.0,6,3.0,Decreased
+EVAL-0311,H23,Peninsula Hotel Chittagong,Chittagong,4,HKC-001,Regional distributor,housekeeping chemicals,Annual contract,BSTI certified,6,3.8,50,5,6,7,5,6,4,3,2,2,3.0,2.0,3,1.0,Discontinued
+EVAL-0312,H23,Peninsula Hotel Chittagong,Chittagong,4,FSH-013,Local market vendor,fresh fish & seafood,Spot purchase,Uncertified,18,1.0,20,0,3,2,1,1,4,2,4,3,5.0,2.0,2,4.0,Discontinued
+EVAL-0313,H23,Peninsula Hotel Chittagong,Chittagong,4,FSH-004,National brand,fresh fish & seafood,Annual contract,Halal certified,18,1.0,20,0,2,3,3,4,6,4,5,4,2.0,4.0,4,2.0,Decreased
+EVAL-0314,H23,Peninsula Hotel Chittagong,Chittagong,4,PKG-003,Local market vendor,packaging & disposables,Spot purchase,Uncertified,48,3.0,100,1,5,5,5,2,1,3,1,4,4.0,1.0,1,2.0,Decreased
+EVAL-0315,H23,Peninsula Hotel Chittagong,Chittagong,4,HKC-007,Local market vendor,housekeeping chemicals,Annual contract,BGMEA/BKMEA approved,24,4.0,20,0,5,4,4,4,3,3,5,2,2.0,3.0,1,4.0,Decreased
+EVAL-0316,H23,Peninsula Hotel Chittagong,Chittagong,4,VGT-017,Regional distributor,fresh vegetables & fruits,Monthly rolling,Fire safety NOC only,36,1.0,100,1,2,3,4,5,6,4,3,3,2.0,7.0,5,5.0,Decreased
+EVAL-0317,H23,Peninsula Hotel Chittagong,Chittagong,4,DRS-003,Local market vendor,dry ration & spices,Monthly rolling,Uncertified,24,1.0,500,0,4,5,3,6,5,5,5,4,5.0,2.0,1,6.0,Decreased
+EVAL-0318,H23,Peninsula Hotel Chittagong,Chittagong,4,PKG-005,Regional distributor,packaging & disposables,Annual contract,Halal certified,18,5.0,500,1,7,6,7,3,1,5,3,3,3.0,,3,5.0,Remained same
+EVAL-0319,H23,Peninsula Hotel Chittagong,Chittagong,4,LIN-009,Local market vendor,linen & textiles,Annual contract,Uncertified,6,2.0,200,1,6,7,4,6,3,4,5,4,6.0,,6,6.0,Remained same
+EVAL-0320,H23,Peninsula Hotel Chittagong,Chittagong,4,BKD-005,Regional distributor,bakery & dairy,Spot purchase,Uncertified,6,5.3,100,4,5,6,4,2,1,3,7,4,4.0,5.0,3,4.0,Discontinued
+EVAL-0321,H23,Peninsula Hotel Chittagong,Chittagong,4,BKD-012,Local market vendor,bakery & dairy,Monthly rolling,Uncertified,6,2.0,200,0,3,4,5,4,3,5,5,6,4.0,3.0,3,2.0,Remained same
+EVAL-0322,H23,Peninsula Hotel Chittagong,Chittagong,4,DRS-010,Local market vendor,dry ration & spices,Annual contract,Halal certified,36,2.0,500,0,6,3,4,5,4,4,5,5,5.0,4.0,3,3.0,Remained same
+EVAL-0323,H23,Peninsula Hotel Chittagong,Chittagong,4,HKC-005,Regional distributor,housekeeping chemicals,Spot purchase,BSTI certified,12,3.1,50,0,2,3,4,7,5,5,4,5,2.0,4.0,3,4.0,Decreased
+EVAL-0324,H23,Peninsula Hotel Chittagong,Chittagong,4,HKC-003,Local market vendor,housekeeping chemicals,Seasonal contract,,18,1.0,50,1,4,3,3,5,2,1,2,2,1.0,6.0,4,5.0,Discontinued
+EVAL-0325,H24,Hotel Mishkat Chittagong,Chittagong,3,FSH-019,Regional distributor,fresh fish & seafood,Spot purchase,Halal certified,3,3.0,50,4,7,6,7,4,3,6,5,6,4.0,3.0,5,2.0,Discontinued
+EVAL-0326,H24,Hotel Mishkat Chittagong,Chittagong,3,PKG-009,Local market vendor,packaging & disposables,Monthly rolling,BSTI certified,12,2.0,1000,1,2,4,4,1,3,5,5,5,1.0,2.0,5,3.0,Decreased
+EVAL-0327,H24,Hotel Mishkat Chittagong,Chittagong,3,HKC-011,Regional distributor,housekeeping chemicals,Annual contract,BGMEA/BKMEA approved,60,4.9,20,0,5,4,3,6,5,3,4,5,4.0,3.0,5,5.0,Decreased
+EVAL-0328,H24,Hotel Mishkat Chittagong,Chittagong,3,DRS-009,Regional distributor,dry ration & spices,Seasonal contract,BSTI certified,12,,50,1,5,4,5,5,5,7,6,7,3.0,1.0,2,1.0,Remained same
+EVAL-0329,H24,Hotel Mishkat Chittagong,Chittagong,3,LIN-011,Local market vendor,linen & textiles,Annual contract,BSTI certified,36,3.0,200,3,7,6,6,3,5,4,3,4,5.0,2.0,3,3.0,Remained same
+EVAL-0330,H24,Hotel Mishkat Chittagong,Chittagong,3,FSH-014,Local market vendor,fresh fish & seafood,Annual contract,,6,1.0,20,1,3,1,3,6,6,4,3,4,1.0,3.0,1,4.0,Discontinued
+EVAL-0331,H24,Hotel Mishkat Chittagong,Chittagong,3,DRS-001,Local market vendor,dry ration & spices,Annual contract,Uncertified,6,2.0,200,0,3,2,2,1,3,3,6,5,5.0,3.0,4,4.0,Discontinued
+EVAL-0332,H24,Hotel Mishkat Chittagong,Chittagong,3,VGT-003,National brand,fresh vegetables & fruits,Annual contract,BGMEA/BKMEA approved,36,1.0,50,0,7,5,5,4,3,4,4,5,7.0,4.0,7,5.0,Increased
+EVAL-0333,H24,Hotel Mishkat Chittagong,Chittagong,3,PTR-003,National brand,poultry & meat,Spot purchase,Uncertified,18,1.0,50,0,4,2,2,7,7,5,5,4,7.0,5.0,6,7.0,Discontinued
+EVAL-0334,H24,Hotel Mishkat Chittagong,Chittagong,3,VGT-002,National brand,fresh vegetables & fruits,Annual contract,BSTI certified,3,1.0,50,2,5,6,6,3,5,3,1,4,3.0,1.0,2,1.0,Remained same
+EVAL-0335,H24,Hotel Mishkat Chittagong,Chittagong,3,PTR-020,Local market vendor,poultry & meat,Annual contract,Uncertified,24,2.0,20,2,5,5,5,4,4,1,1,2,2.0,2.0,3,5.0,Decreased
+EVAL-0336,H24,Hotel Mishkat Chittagong,Chittagong,3,PTR-008,Regional distributor,poultry & meat,Annual contract,Fire safety NOC only,12,1.0,100,3,3,3,3,3,5,2,5,2,3.0,1.0,4,3.0,Discontinued
+EVAL-0337,H25,Rose View Hotel Sylhet,Sylhet,4,PTR-003,National brand,poultry & meat,Monthly rolling,,24,1.0,100,0,7,6,7,4,3,5,4,3,4.0,6.0,7,6.0,Increased
+EVAL-0338,H25,Rose View Hotel Sylhet,Sylhet,4,LIN-007,Regional distributor,linen & textiles,Seasonal contract,BSTI certified,12,5.7,200,0,5,3,6,6,7,6,7,6,4.0,,3,4.0,Remained same
+EVAL-0339,H25,Rose View Hotel Sylhet,Sylhet,4,HKC-009,Local market vendor,housekeeping chemicals,Monthly rolling,Uncertified,24,1.0,50,0,5,4,3,3,5,5,5,3,4.0,4.0,3,2.0,Decreased
+EVAL-0340,H25,Rose View Hotel Sylhet,Sylhet,4,PTR-022,National brand,poultry & meat,Annual contract,Fire safety NOC only,12,2.0,10,2,6,5,7,6,5,5,7,6,5.0,1.0,3,2.0,Increased
+EVAL-0341,H25,Rose View Hotel Sylhet,Sylhet,4,BKD-017,National brand,bakery & dairy,Monthly rolling,Fire safety NOC only,48,8.5,200,1,6,7,7,6,7,5,6,5,3.0,3.0,3,,Increased
+EVAL-0342,H25,Rose View Hotel Sylhet,Sylhet,4,HKC-006,Local market vendor,housekeeping chemicals,Spot purchase,Uncertified,24,2.0,20,2,3,3,3,3,3,3,6,3,3.0,2.0,3,3.0,Discontinued
+EVAL-0343,H25,Rose View Hotel Sylhet,Sylhet,4,VGT-006,Local market vendor,fresh vegetables & fruits,Annual contract,Uncertified,18,1.0,20,3,5,5,4,5,4,5,4,2,1.0,3.0,2,2.0,Decreased
+EVAL-0344,H25,Rose View Hotel Sylhet,Sylhet,4,LIN-005,Local market vendor,linen & textiles,Monthly rolling,Uncertified,36,3.0,100,1,5,4,3,3,2,4,5,5,5.0,3.0,3,2.0,Decreased
+EVAL-0345,H25,Rose View Hotel Sylhet,Sylhet,4,DRS-012,Regional distributor,dry ration & spices,,Halal certified,18,6.5,200,0,6,7,6,3,7,3,4,3,4.0,,2,3.0,Increased
+EVAL-0346,H25,Rose View Hotel Sylhet,Sylhet,4,BKD-009,National brand,bakery & dairy,Annual contract,Halal certified,12,4.9,200,2,5,5,5,6,4,3,6,4,2.0,,5,5.0,Remained same
+EVAL-0347,H25,Rose View Hotel Sylhet,Sylhet,4,PTR-019,Regional distributor,poultry & meat,Spot purchase,Halal certified,48,3.0,50,0,5,7,6,2,3,7,6,6,4.0,5.0,3,6.0,Increased
+EVAL-0348,H25,Rose View Hotel Sylhet,Sylhet,4,FSH-032,National brand,fresh fish & seafood,Monthly rolling,BSTI certified,36,1.0,10,0,6,6,7,7,6,7,7,7,5.0,1.0,3,3.0,Increased
+EVAL-0349,H25,Rose View Hotel Sylhet,Sylhet,4,PTR-014,National brand,poultry & meat,Spot purchase,Fire safety NOC only,24,1.0,10,2,3,3,6,7,6,3,3,4,1.0,2.0,5,3.0,Decreased
+EVAL-0350,H25,Rose View Hotel Sylhet,Sylhet,4,HKC-001,Regional distributor,housekeeping chemicals,Annual contract,BSTI certified,48,,10,1,6,6,5,3,2,4,2,3,3.0,5.0,4,4.0,Remained same
+EVAL-0351,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,PTR-002,Regional distributor,poultry & meat,Monthly rolling,Halal certified,24,2.0,50,0,7,7,7,3,1,6,3,4,,5.0,5,4.0,Increased
+EVAL-0352,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,PKG-003,Local market vendor,packaging & disposables,Monthly rolling,Fire safety NOC only,36,2.0,100,1,5,4,6,3,1,2,1,1,6.0,7.0,4,5.0,Decreased
+EVAL-0353,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,PTR-023,Regional distributor,poultry & meat,Annual contract,Fire safety NOC only,36,,10,0,5,7,5,4,2,2,4,2,3.0,1.0,5,5.0,Remained same
+EVAL-0354,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,FSH-030,Regional distributor,fresh fish & seafood,Annual contract,Uncertified,12,2.0,50,2,6,3,5,6,7,2,2,2,2.0,1.0,1,1.0,Decreased
+EVAL-0355,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,BKD-015,Local market vendor,bakery & dairy,Annual contract,Halal certified,24,3.0,50,0,1,3,4,6,2,2,1,5,6.0,7.0,5,7.0,Discontinued
+EVAL-0356,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,BKD-005,Regional distributor,bakery & dairy,Annual contract,BGMEA/BKMEA approved,18,4.4,200,0,3,1,5,5,6,5,4,4,5.0,4.0,5,3.0,Discontinued
+EVAL-0357,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,PTR-015,Local market vendor,poultry & meat,Annual contract,Halal certified,12,1.0,100,1,5,5,3,3,6,7,5,4,,5.0,2,5.0,Decreased
+EVAL-0358,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,FSH-011,Local market vendor,fresh fish & seafood,Annual contract,Uncertified,24,1.0,50,3,3,2,1,4,4,5,5,4,3.0,5.0,2,3.0,Discontinued
+EVAL-0359,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,VGT-014,Regional distributor,fresh vegetables & fruits,Annual contract,Halal certified,24,,100,0,6,3,5,3,4,5,3,5,1.0,1.0,1,3.0,Remained same
+EVAL-0360,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,PTR-017,National brand,poultry & meat,Annual contract,Fire safety NOC only,60,1.0,20,0,6,6,7,3,3,7,7,7,3.0,,3,,Increased
+EVAL-0361,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,PTR-001,Regional distributor,poultry & meat,Spot purchase,BGMEA/BKMEA approved,3,1.0,10,2,6,4,4,3,4,3,2,3,4.0,5.0,5,4.0,Decreased
+EVAL-0362,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,FSH-032,National brand,fresh fish & seafood,Annual contract,BSTI certified,12,2.0,20,1,5,4,3,7,6,5,7,6,1.0,1.0,5,3.0,Remained same
+EVAL-0363,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,VGT-012,National brand,fresh vegetables & fruits,Monthly rolling,Halal certified,48,2.0,50,0,6,5,6,6,7,6,7,5,5.0,5.0,5,4.0,Increased
+EVAL-0364,H26,Hotel Noorjahan Grand Sylhet,Sylhet,4,GAT-010,Regional distributor,guest amenities & toiletries,Monthly rolling,,36,4.5,50,3,3,4,5,4,2,2,3,4,1.0,4.0,3,2.0,Discontinued
+EVAL-0365,H27,Hotel Star Pacific Sylhet,Sylhet,3,HKC-001,Regional distributor,housekeeping chemicals,Annual contract,Uncertified,24,4.2,50,0,5,6,5,3,4,4,6,4,2.0,3.0,2,1.0,Remained same
+EVAL-0366,H27,Hotel Star Pacific Sylhet,Sylhet,3,PTR-016,National brand,poultry & meat,Annual contract,BSTI certified,3,3.0,100,1,6,5,5,3,4,6,5,5,,3.0,1,5.0,Increased
+EVAL-0367,H27,Hotel Star Pacific Sylhet,Sylhet,3,FSH-005,Regional distributor,fresh fish & seafood,Spot purchase,Halal certified,6,,5,0,4,6,5,7,7,3,2,3,4.0,,4,7.0,Remained same
+EVAL-0368,H27,Hotel Star Pacific Sylhet,Sylhet,3,VGT-016,Local market vendor,fresh vegetables & fruits,Annual contract,Fire safety NOC only,6,2.0,50,2,3,5,5,5,4,5,4,4,1.0,5.0,5,2.0,Decreased
+EVAL-0369,H27,Hotel Star Pacific Sylhet,Sylhet,3,LIN-004,National brand,linen & textiles,,Uncertified,48,5.1,20,5,6,7,6,7,7,4,4,3,6.0,6.0,4,6.0,Discontinued
+EVAL-0370,H27,Hotel Star Pacific Sylhet,Sylhet,3,HKC-009,Local market vendor,housekeeping chemicals,Monthly rolling,Fire safety NOC only,24,3.0,50,0,4,3,3,7,4,6,7,6,5.0,5.0,5,5.0,Remained same
+EVAL-0371,H27,Hotel Star Pacific Sylhet,Sylhet,3,PKG-003,Local market vendor,packaging & disposables,Monthly rolling,Halal certified,6,1.0,1000,1,1,3,5,3,2,4,4,3,3.0,7.0,6,4.0,Decreased
+EVAL-0372,H27,Hotel Star Pacific Sylhet,Sylhet,3,FSH-022,Regional distributor,fresh fish & seafood,Annual contract,BSTI certified,6,1.0,20,1,4,3,2,3,5,6,5,4,3.0,3.0,2,1.0,Discontinued
+EVAL-0373,H27,Hotel Star Pacific Sylhet,Sylhet,3,BKD-002,Local market vendor,bakery & dairy,Annual contract,Uncertified,36,1.0,50,0,3,5,4,5,7,6,7,6,4.0,1.0,1,3.0,Remained same
+EVAL-0374,H27,Hotel Star Pacific Sylhet,Sylhet,3,FSH-006,Local market vendor,fresh fish & seafood,Monthly rolling,Uncertified,24,1.0,10,0,3,2,2,4,6,3,3,4,3.0,1.0,1,4.0,Discontinued
+EVAL-0375,H27,Hotel Star Pacific Sylhet,Sylhet,3,PKG-004,Regional distributor,packaging & disposables,Annual contract,Halal certified,24,5.5,100,2,1,4,4,3,2,6,3,4,3.0,3.0,4,4.0,Decreased
+EVAL-0376,H27,Hotel Star Pacific Sylhet,Sylhet,3,BKD-017,National brand,bakery & dairy,Monthly rolling,Fire safety NOC only,12,10.7,200,5,4,3,3,7,7,6,7,7,3.0,6.0,6,6.0,Discontinued
+EVAL-0377,H28,Niramish Eco Resort Sylhet,Sylhet,3,PTR-007,National brand,poultry & meat,Monthly rolling,Uncertified,18,1.0,50,3,3,4,2,6,4,6,7,7,6.0,7.0,6,4.0,Discontinued
+EVAL-0378,H28,Niramish Eco Resort Sylhet,Sylhet,3,FSH-010,Regional distributor,fresh fish & seafood,Monthly rolling,Uncertified,24,2.0,5,1,4,5,5,3,1,4,6,6,5.0,4.0,7,5.0,Decreased
+EVAL-0379,H28,Niramish Eco Resort Sylhet,Sylhet,3,GAT-008,Regional distributor,guest amenities & toiletries,Monthly rolling,BGMEA/BKMEA approved,48,3.7,500,0,7,5,4,3,4,5,5,5,3.0,5.0,7,6.0,Increased
+EVAL-0380,H28,Niramish Eco Resort Sylhet,Sylhet,3,DRS-014,Regional distributor,dry ration & spices,Spot purchase,Fire safety NOC only,60,4.9,100,0,5,3,6,1,3,6,6,5,4.0,1.0,4,,Remained same
+EVAL-0381,H28,Niramish Eco Resort Sylhet,Sylhet,3,VGT-008,Local market vendor,fresh vegetables & fruits,Monthly rolling,Uncertified,12,1.0,100,2,2,3,4,3,3,3,3,6,2.0,3.0,4,2.0,Discontinued
+EVAL-0382,H28,Niramish Eco Resort Sylhet,Sylhet,3,PTR-011,National brand,poultry & meat,Seasonal contract,Halal certified,18,2.0,100,2,5,6,6,5,3,4,4,4,4.0,4.0,5,4.0,Remained same
+EVAL-0383,H28,Niramish Eco Resort Sylhet,Sylhet,3,GAT-003,National brand,guest amenities & toiletries,Spot purchase,BSTI certified,36,,200,0,5,6,5,7,3,7,7,7,5.0,,5,4.0,Increased
+EVAL-0384,H28,Niramish Eco Resort Sylhet,Sylhet,3,PTR-008,Regional distributor,poultry & meat,,Halal certified,24,3.0,100,0,5,6,5,7,6,4,5,4,1.0,1.0,3,2.0,Increased
+EVAL-0385,H28,Niramish Eco Resort Sylhet,Sylhet,3,FSH-003,Local market vendor,fresh fish & seafood,Annual contract,Halal certified,36,1.0,10,0,6,4,5,1,7,4,5,2,3.0,4.0,1,1.0,Remained same
+EVAL-0386,H28,Niramish Eco Resort Sylhet,Sylhet,3,VGT-014,Regional distributor,fresh vegetables & fruits,Spot purchase,BSTI certified,60,1.0,20,0,3,1,3,4,3,6,5,5,,,3,4.0,Discontinued
+EVAL-0387,H28,Niramish Eco Resort Sylhet,Sylhet,3,PTR-018,Local market vendor,poultry & meat,Spot purchase,BSTI certified,18,2.0,50,1,5,4,4,1,3,1,3,1,4.0,1.0,1,4.0,Decreased
+EVAL-0388,H28,Niramish Eco Resort Sylhet,Sylhet,3,FSH-016,Local market vendor,fresh fish & seafood,Monthly rolling,Halal certified,24,1.0,10,0,5,7,5,2,1,4,2,2,5.0,3.0,7,3.0,Remained same
+EVAL-0389,H29,Hotel Varendra Rajshahi,Rajshahi,4,FSH-012,Local market vendor,fresh fish & seafood,Monthly rolling,Halal certified,18,1.0,50,1,3,4,4,3,4,4,4,3,5.0,,5,7.0,Decreased
+EVAL-0390,H29,Hotel Varendra Rajshahi,Rajshahi,4,LIN-009,Local market vendor,linen & textiles,Annual contract,BGMEA/BKMEA approved,24,2.0,100,0,2,3,3,2,3,5,3,4,4.0,2.0,5,2.0,Decreased
+EVAL-0391,H29,Hotel Varendra Rajshahi,Rajshahi,4,LIN-003,Local market vendor,linen & textiles,Spot purchase,Fire safety NOC only,18,1.0,200,0,4,6,5,3,3,6,3,5,5.0,4.0,2,5.0,Remained same
+EVAL-0392,H29,Hotel Varendra Rajshahi,Rajshahi,4,BKD-006,National brand,bakery & dairy,Annual contract,BSTI certified,18,8.4,200,5,7,7,6,6,4,7,7,7,5.0,5.0,7,4.0,Discontinued
+EVAL-0393,H29,Hotel Varendra Rajshahi,Rajshahi,4,LIN-012,Regional distributor,linen & textiles,Monthly rolling,Halal certified,12,4.3,200,1,4,7,5,7,5,4,5,2,1.0,4.0,4,2.0,Remained same
+EVAL-0394,H29,Hotel Varendra Rajshahi,Rajshahi,4,BKD-014,National brand,bakery & dairy,Annual contract,BGMEA/BKMEA approved,24,6.4,100,2,5,3,3,4,6,7,4,5,7.0,5.0,6,5.0,Decreased
+EVAL-0395,H29,Hotel Varendra Rajshahi,Rajshahi,4,HKC-008,Local market vendor,housekeeping chemicals,Monthly rolling,BSTI certified,36,1.0,50,0,4,4,5,4,3,1,6,1,3.0,3.0,2,3.0,Decreased
+EVAL-0396,H29,Hotel Varendra Rajshahi,Rajshahi,4,HKC-003,Local market vendor,housekeeping chemicals,Seasonal contract,Halal certified,18,4.0,10,1,2,2,5,3,1,4,5,4,2.0,4.0,4,4.0,Discontinued
+EVAL-0397,H29,Hotel Varendra Rajshahi,Rajshahi,4,BKD-011,Regional distributor,bakery & dairy,Annual contract,Halal certified,24,4.6,100,4,6,6,5,3,5,6,3,6,1.0,1.0,1,1.0,Discontinued
+EVAL-0398,H29,Hotel Varendra Rajshahi,Rajshahi,4,DRS-005,National brand,dry ration & spices,Monthly rolling,BSTI certified,84,5.5,100,1,4,4,5,6,4,4,4,6,2.0,1.0,2,3.0,Remained same
+EVAL-0399,H29,Hotel Varendra Rajshahi,Rajshahi,4,PTR-019,Regional distributor,poultry & meat,Annual contract,Halal certified,6,1.0,100,0,6,7,6,5,3,4,1,1,5.0,3.0,4,4.0,Remained same
+EVAL-0400,H29,Hotel Varendra Rajshahi,Rajshahi,4,PTR-016,National brand,poultry & meat,Annual contract,Fire safety NOC only,24,1.0,100,2,5,4,4,7,6,5,4,6,3.0,5.0,6,2.0,Remained same
+EVAL-0401,H29,Hotel Varendra Rajshahi,Rajshahi,4,LIN-006,Local market vendor,linen & textiles,Monthly rolling,Fire safety NOC only,12,1.0,100,3,6,4,6,2,1,1,1,2,4.0,2.0,1,1.0,Decreased
+EVAL-0402,H29,Hotel Varendra Rajshahi,Rajshahi,4,PKG-007,Local market vendor,packaging & disposables,Spot purchase,Halal certified,12,2.0,100,3,4,4,5,3,3,2,4,4,7.0,7.0,4,6.0,Decreased
+EVAL-0403,H30,Hotel Nice International Rajshahi,Rajshahi,3,HKC-009,Local market vendor,housekeeping chemicals,Annual contract,Uncertified,12,2.0,10,2,3,3,4,4,2,6,6,5,2.0,2.0,1,3.0,Decreased
+EVAL-0404,H30,Hotel Nice International Rajshahi,Rajshahi,3,FSH-002,Local market vendor,fresh fish & seafood,Monthly rolling,Halal certified,24,3.0,50,1,4,2,1,4,5,4,4,5,3.0,2.0,3,3.0,Discontinued
+EVAL-0405,H30,Hotel Nice International Rajshahi,Rajshahi,3,LIN-004,National brand,linen & textiles,Spot purchase,BGMEA/BKMEA approved,24,8.4,50,3,7,5,7,5,6,5,5,7,4.0,3.0,2,4.0,Remained same
+EVAL-0406,H30,Hotel Nice International Rajshahi,Rajshahi,3,LIN-009,Local market vendor,linen & textiles,Annual contract,Uncertified,60,2.0,50,1,5,7,5,3,1,6,4,4,,4.0,2,,Remained same
+EVAL-0407,H30,Hotel Nice International Rajshahi,Rajshahi,3,BKD-002,Local market vendor,bakery & dairy,Annual contract,Uncertified,18,2.0,100,0,3,2,5,3,1,4,3,3,2.0,5.0,5,4.0,Discontinued
+EVAL-0408,H30,Hotel Nice International Rajshahi,Rajshahi,3,VGT-007,Regional distributor,fresh vegetables & fruits,Annual contract,,48,1.0,100,0,5,5,5,7,6,3,5,2,7.0,6.0,6,6.0,Remained same
+EVAL-0409,H30,Hotel Nice International Rajshahi,Rajshahi,3,PTR-013,Regional distributor,poultry & meat,Monthly rolling,Fire safety NOC only,60,1.0,50,1,5,7,5,6,4,4,7,6,4.0,,5,4.0,Increased
+EVAL-0410,H30,Hotel Nice International Rajshahi,Rajshahi,3,HKC-004,Regional distributor,housekeeping chemicals,Annual contract,BSTI certified,36,5.9,10,1,3,3,4,5,4,6,2,7,5.0,3.0,4,4.0,Decreased
+EVAL-0411,H30,Hotel Nice International Rajshahi,Rajshahi,3,DRS-010,Local market vendor,dry ration & spices,Spot purchase,Halal certified,36,2.0,500,0,5,2,2,2,4,5,6,5,4.0,4.0,7,5.0,Discontinued
+EVAL-0412,H30,Hotel Nice International Rajshahi,Rajshahi,3,PKG-007,Local market vendor,packaging & disposables,Spot purchase,Uncertified,6,1.0,100,1,4,3,2,5,5,6,7,7,4.0,5.0,7,3.0,Discontinued
+EVAL-0413,H30,Hotel Nice International Rajshahi,Rajshahi,3,PKG-006,National brand,packaging & disposables,Spot purchase,Uncertified,12,11.7,100,0,4,4,5,5,3,6,7,5,3.0,2.0,5,2.0,Remained same
+EVAL-0414,H30,Hotel Nice International Rajshahi,Rajshahi,3,LIN-008,Regional distributor,linen & textiles,Monthly rolling,Halal certified,48,4.0,20,1,2,2,1,3,7,5,4,6,6.0,6.0,6,5.0,Discontinued
+EVAL-0415,H31,Hotel Parjatan Rajshahi,Rajshahi,3,VGT-005,National brand,fresh vegetables & fruits,Annual contract,Halal certified,18,3.0,50,2,7,6,6,5,4,6,6,6,5.0,4.0,6,1.0,Increased
+EVAL-0416,H31,Hotel Parjatan Rajshahi,Rajshahi,3,BKD-002,Local market vendor,bakery & dairy,Monthly rolling,Halal certified,18,5.6,50,2,3,5,4,5,7,5,5,6,2.0,,1,1.0,Remained same
+EVAL-0417,H31,Hotel Parjatan Rajshahi,Rajshahi,3,PTR-016,National brand,poultry & meat,Annual contract,Fire safety NOC only,18,2.0,10,0,4,3,1,2,4,4,4,3,3.0,3.0,2,,Discontinued
+EVAL-0418,H31,Hotel Parjatan Rajshahi,Rajshahi,3,VGT-009,Regional distributor,fresh vegetables & fruits,Annual contract,Uncertified,24,1.0,50,0,5,5,5,4,5,6,3,4,6.0,5.0,4,7.0,Remained same
+EVAL-0419,H31,Hotel Parjatan Rajshahi,Rajshahi,3,VGT-007,Regional distributor,fresh vegetables & fruits,Spot purchase,Halal certified,24,3.0,50,2,2,4,2,1,3,5,4,5,2.0,3.0,6,5.0,Discontinued
+EVAL-0420,H31,Hotel Parjatan Rajshahi,Rajshahi,3,HKC-005,Regional distributor,housekeeping chemicals,Monthly rolling,Uncertified,6,3.0,20,2,5,4,4,5,7,5,4,4,3.0,3.0,1,3.0,Decreased
+EVAL-0421,H31,Hotel Parjatan Rajshahi,Rajshahi,3,HKC-009,Local market vendor,housekeeping chemicals,Annual contract,BSTI certified,36,,20,3,5,4,5,5,4,4,2,3,5.0,4.0,6,6.0,Remained same
+EVAL-0422,H31,Hotel Parjatan Rajshahi,Rajshahi,3,GAT-002,National brand,guest amenities & toiletries,Monthly rolling,Halal certified,18,3.8,100,3,2,3,1,7,6,4,6,4,3.0,6.0,3,4.0,Discontinued
+EVAL-0423,H31,Hotel Parjatan Rajshahi,Rajshahi,3,PTR-022,National brand,poultry & meat,Monthly rolling,BSTI certified,6,2.0,50,1,5,7,7,2,6,5,2,4,2.0,3.0,3,1.0,Increased
+EVAL-0424,H31,Hotel Parjatan Rajshahi,Rajshahi,3,FSH-018,Regional distributor,fresh fish & seafood,Spot purchase,BSTI certified,12,1.0,10,1,4,5,6,3,5,4,4,4,3.0,6.0,3,2.0,Remained same
+EVAL-0425,H31,Hotel Parjatan Rajshahi,Rajshahi,3,PKG-003,Local market vendor,packaging & disposables,Spot purchase,Uncertified,12,3.9,200,0,4,2,4,5,5,2,3,1,4.0,4.0,6,4.0,Discontinued
+EVAL-0426,H31,Hotel Parjatan Rajshahi,Rajshahi,3,VGT-006,Local market vendor,fresh vegetables & fruits,Annual contract,BSTI certified,24,1.0,20,2,6,5,6,4,3,2,4,4,2.0,,4,2.0,Remained same
+EVAL-0427,H31,Hotel Parjatan Rajshahi,Rajshahi,3,FSH-023,Local market vendor,fresh fish & seafood,Annual contract,BSTI certified,24,3.0,20,3,5,5,4,5,5,4,4,3,4.0,3.0,5,2.0,Remained same
+EVAL-0428,H31,Hotel Parjatan Rajshahi,Rajshahi,3,VGT-018,National brand,fresh vegetables & fruits,Annual contract,Halal certified,12,2.0,20,1,3,4,2,6,5,6,7,7,5.0,5.0,2,5.0,Discontinued
+EVAL-0429,H32,Hotel Silk City Rajshahi,Rajshahi,3,GAT-005,Regional distributor,guest amenities & toiletries,Monthly rolling,BSTI certified,24,2.0,100,0,5,4,5,6,5,7,5,3,4.0,7.0,4,6.0,Remained same
+EVAL-0430,H32,Hotel Silk City Rajshahi,Rajshahi,3,VGT-008,Local market vendor,fresh vegetables & fruits,Annual contract,Halal certified,18,1.0,20,0,5,2,5,2,3,7,7,5,7.0,6.0,6,5.0,Discontinued
+EVAL-0431,H32,Hotel Silk City Rajshahi,Rajshahi,3,DRS-003,Local market vendor,dry ration & spices,Monthly rolling,Halal certified,36,2.3,200,2,4,3,4,5,4,5,4,3,4.0,1.0,1,1.0,Decreased
+EVAL-0432,H32,Hotel Silk City Rajshahi,Rajshahi,3,LIN-010,Local market vendor,linen & textiles,Spot purchase,BSTI certified,18,3.9,20,1,3,5,5,4,6,4,4,3,4.0,5.0,4,3.0,Remained same
+EVAL-0433,H32,Hotel Silk City Rajshahi,Rajshahi,3,GAT-001,Regional distributor,guest amenities & toiletries,Monthly rolling,Halal certified,12,5.5,100,0,3,3,4,3,2,2,2,2,4.0,4.0,2,1.0,Decreased
+EVAL-0434,H32,Hotel Silk City Rajshahi,Rajshahi,3,LIN-011,Local market vendor,linen & textiles,Annual contract,Uncertified,18,,50,1,2,3,2,1,2,4,3,4,7.0,5.0,3,2.0,Discontinued
+EVAL-0435,H32,Hotel Silk City Rajshahi,Rajshahi,3,VGT-012,National brand,fresh vegetables & fruits,Monthly rolling,Uncertified,36,2.0,20,0,5,5,5,3,4,5,5,6,4.0,4.0,3,7.0,Remained same
+EVAL-0436,H32,Hotel Silk City Rajshahi,Rajshahi,3,HKC-008,Local market vendor,housekeeping chemicals,Annual contract,Halal certified,24,5.2,20,0,1,2,3,7,2,3,1,1,5.0,4.0,5,5.0,Discontinued
+EVAL-0437,H32,Hotel Silk City Rajshahi,Rajshahi,3,VGT-001,Local market vendor,fresh vegetables & fruits,Annual contract,Halal certified,36,2.0,50,2,2,2,4,5,6,3,6,5,3.0,6.0,5,4.0,Discontinued
+EVAL-0438,H32,Hotel Silk City Rajshahi,Rajshahi,3,PKG-005,Regional distributor,packaging & disposables,Spot purchase,Halal certified,18,4.1,200,0,3,3,5,4,4,1,1,3,5.0,3.0,5,3.0,Decreased
+EVAL-0439,H32,Hotel Silk City Rajshahi,Rajshahi,3,PKG-007,Local market vendor,packaging & disposables,Annual contract,Halal certified,24,3.4,200,3,6,5,3,3,3,5,6,6,2.0,4.0,3,,Decreased
+EVAL-0440,H32,Hotel Silk City Rajshahi,Rajshahi,3,DRS-001,Local market vendor,dry ration & spices,Monthly rolling,Fire safety NOC only,6,3.2,200,2,2,3,3,2,3,3,4,5,6.0,3.0,6,6.0,Discontinued
+EVAL-0441,H32,Hotel Silk City Rajshahi,Rajshahi,3,HKC-005,Regional distributor,housekeeping chemicals,Annual contract,Halal certified,18,2.5,10,1,5,3,5,4,5,4,5,5,1.0,4.0,1,2.0,Remained same
+EVAL-0442,H32,Hotel Silk City Rajshahi,Rajshahi,3,PTR-014,National brand,poultry & meat,Annual contract,Halal certified,18,1.0,20,2,3,6,6,3,4,7,7,7,5.0,,3,5.0,Remained same
